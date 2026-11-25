@@ -3,4 +3,5 @@
 | Name | Ru user | Github |
 | --- | --- | --- |
 | Ragnar Már Róbertsson | ragnar23 | CupOfCake |
+| Viktor Yngvi Ísaksson  | viktori25 | viktoryngvi |
 | x | x | x |
