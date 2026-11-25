@@ -1,9 +1,13 @@
 Welcome to the KnowledgeBase2 wiki!
 
-## Lectures
+## Lecture notes
 * [[Lecture 1:  Introduction to Cyber Security]]
 * Lecture 2
 * Lecture 3
+
+## Terminology
+* a
+* b
 
 ## Online Resources
 * a
