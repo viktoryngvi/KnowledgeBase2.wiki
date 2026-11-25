@@ -15,6 +15,6 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * b
 
 ## Tools & Commands
-* [Linux](Linux Console Commands)
+* [Linux](Linux-Console-Commands)
 * Windows
 * MacOs
