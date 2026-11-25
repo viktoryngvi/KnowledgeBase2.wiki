@@ -8,10 +8,10 @@ Welcome to the KnowledgeBase2 wiki! <br>
 
 ## Terminology
 * [[Glossary Index]]
-* [[Core concepts and defense]]
-* [[Design principles and access]]
-* [[Threats and malware]]
-* [[Vulnerabilities and Exploits]]
+  * [[Core concepts and defense]]
+  * [[Design principles and access]]
+  * [[Threats and malware]]
+  * [[Vulnerabilities and Exploits]]
 
 ## Online Resources
 * [[Online resources]]
