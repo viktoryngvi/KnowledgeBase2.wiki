@@ -15,6 +15,6 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * b
 
 ## Tools & Commands
-* Linux
+* [Linux](Lis)
 * Windows
 * MacOs
