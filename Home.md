@@ -14,8 +14,7 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * [[Vulnerabilities and Exploits]]
 
 ## Online Resources
-* a
-* b
+* [[Online resources]]
 
 ## Tools & Commands
 * [Linux](Linux-Console-Commands)
