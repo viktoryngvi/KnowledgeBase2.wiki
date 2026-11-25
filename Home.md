@@ -7,9 +7,11 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * [[Lecture 3: Command Line Interface]]
 
 ## Terminology
+* [[Glossary Index]]
 * [[Core concepts and defense]]
 * [[Design principles and access]]
 * [[Threats and malware]]
+* [[Vulnerabilities and Exploits]]
 
 ## Online Resources
 * a
