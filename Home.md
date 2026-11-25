@@ -7,7 +7,7 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * [[Lecture 3: Command Line Interface]]
 
 ## Terminology
-* [[Core conccepts and defence]]
+* [[Core concepts and defense]]
 * [[Design principles and access]]
 
 ## Online Resources
