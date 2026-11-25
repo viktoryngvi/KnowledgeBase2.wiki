@@ -1,4 +1,4 @@
-Welcome to the KnowledgeBase2 wiki!
+Welcome to the KnowledgeBase2 wiki! <br>
 [[Contributors]]
 
 ## Lecture notes
