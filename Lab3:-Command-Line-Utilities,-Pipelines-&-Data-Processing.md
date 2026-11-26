@@ -426,3 +426,7 @@ Command-line skills are widely used in:
 # One-Sentence Summary
 
 This lab demonstrated how complex problems can be solved by combining small command-line utilities to locate, filter, transform, analyze, and automate the processing of text, JSON, logs, and filesystem data.
+
+---
+
+**This summary was created with the assistance of a generative AI.**
