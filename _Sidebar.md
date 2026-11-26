@@ -8,6 +8,8 @@
 * [[Lecture 3: Command Line Interface]]
 * [[Lecture 4: Operating Systems]]
 
+#### Notes from Lab assignments
+
 #### Terminology
 * [[Glossary Index]]
   * [[Core concepts and defense]]
