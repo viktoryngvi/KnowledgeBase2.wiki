@@ -8,7 +8,7 @@
 | Type | Command | Usecase | usefull flags | Vulnerabilities |
 | --- | --- | --- | --- | --- |
 | **Manual** | **man `<command>`** | understanding other commands |  | Unknown |
-| Navigation | ls | listing all files in the current directory | -a | Unknown |
+| Navigation | ls | listing all files in the current directory | -a -l | Unknown |
 | Navigation | cd `<dir name>` | changing directory |  | Unknown |
 | Files | mkdir `<dirname>` | creating a directory |  | Unknown |
 | Files | touch `<filename>` | creating a file |  | Unknown |
