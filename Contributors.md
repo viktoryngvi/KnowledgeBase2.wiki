@@ -4,4 +4,4 @@
 | --- | --- | --- |
 | Ragnar Már Róbertsson | ragnar23 | CupOfCake |
 | Viktor Yngvi Ísaksson  | viktori25 | viktoryngvi |
-| x | x | x |
+| Bjarki Þór Ívarsson | bjarkii20 | bjarkiivars |
