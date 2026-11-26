@@ -109,3 +109,7 @@ Once authenticated, the OS uses a User ID (UID) to enforce authorization models:
 | **Rootkits** | Persistent malware designed to hide its presence and maintain remote control (e.g., for botnets). It hooks into or sits before system calls to filter out malicious files and processes from tools like `ls` and `ps`. | Kernel integrity protections, secure boot, and external offline scanning. |
 | **Zero-Day Vulnerabilities** | Flaws known to attackers before the vendor is aware, leaving zero days to patch. | **Defense in Depth:** Rely on layered security controls (firewalls, strict access control, least privilege, and network segmentation) to contain the breach. |
 | **DMA (Direct Memory Access) Attacks** | Hardware-level attacks (e.g., Thunderspy via Thunderbolt) where a bus master reads/writes physical RAM directly, completely bypassing the CPU, kernel, OS permissions, and encryption. | OS-level controls cannot stop DMA attacks once physical access occurs; requires hardware-level IOMMU/DMA protection and disabling vulnerable ports. |
+
+---
+*Wiki page was created with the help of generative AI.*  
+*Raw lecture notes can be found here: [Lecture_4](https://github.com/viktoryngvi/KnowledgeBase2/blob/main/Raw_Lecture_Notes/Ragnar23_L4.txt)*
