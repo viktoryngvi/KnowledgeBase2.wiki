@@ -9,6 +9,7 @@
 * [[Lecture 4: Operating Systems]]
 
 #### Notes from Lab assignments
+* [Lab1: Patch Management](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab1:-Patch-Management)
 * [Lab2: Virtualization](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab2:-Virtualization)
 * [Lab3: Command Line Utilities, Pipelines & Data Processing](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab3:-Command-Line-Utilities,-Pipelines-&-Data-Processing)
 * [Lab4: Monitoring, Logging & Reporting](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab4:-Monitoring;-Logging-&-Reporting)
