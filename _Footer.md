@@ -1,3 +1,1 @@
----
-
-[[Contributors]]
+See [[Contributors]] here
