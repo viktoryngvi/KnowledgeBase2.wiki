@@ -227,4 +227,6 @@ The whole claim
 ## Summary
 <img width="522" height="363" alt="image" src="https://github.com/user-attachments/assets/30dd4343-dc48-4769-80d0-b728d344d73a" />
 
+**original notes uploaded by Bjarki**
+
 
