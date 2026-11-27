@@ -7,6 +7,7 @@
 * [[Lecture 2: Virtualization]]
 * [[Lecture 3: Command Line Interface]]
 * [[Lecture 4: Operating Systems]]
+* [[Lecture 5: Cryptography]]
 
 #### Notes from Lab assignments
 * [Lab1: Patch Management](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab1:-Patch-Management)
