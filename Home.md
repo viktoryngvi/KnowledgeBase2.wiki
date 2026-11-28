@@ -27,4 +27,4 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * [[Quiz 2 ‐ Virtualization]]
 * [[Quiz 3 ‐ Command Line]]
 * [[Quiz 4 ‐ OS Security]]
-* [[Quiz 5 - Cryptography]]
+* [[Quiz 5 ‐ Cryptography]]
