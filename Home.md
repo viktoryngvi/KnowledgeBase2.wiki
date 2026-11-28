@@ -21,3 +21,6 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * [Linux](Linux-Console-Commands)
 * [Windows](Windows-Console-Commands)
 * MacOs
+
+## Quizzes and answers
+* [[Quiz 1 ‐ Introduction]]
