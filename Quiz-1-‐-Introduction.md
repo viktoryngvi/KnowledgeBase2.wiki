@@ -1,6 +1,6 @@
 1. What is the definition of the "attack surface"?
 
-Answer: The sum of all potential vulnerabilities in a system where an attacker could try to subvert its intended purpose
+   Answer: The sum of all potential vulnerabilities in a system where an attacker could try to subvert its intended purpose
 
 2. A CVE is published with a CVSS score of 9.8. What does that tell you about the machine that you administer?
 
