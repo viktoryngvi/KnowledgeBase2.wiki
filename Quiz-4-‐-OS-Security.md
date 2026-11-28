@@ -42,6 +42,6 @@
 
 10. 30 3 * * * root /usr/local/bin/backup.sh
 
-   runs the script as root in /etc/crontab. The line pasted into a user's own crontab does not. Why?
+      runs the script as root in /etc/crontab. The line pasted into a user's own crontab does not. Why?
 
-   Answer: A user's table has no user field: root is the command's first word.
+      Answer: A user's table has no user field: root is the command's first word.
