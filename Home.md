@@ -26,3 +26,4 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * [[Quiz 1 ‐ Introduction]]
 * [[Quiz 2 ‐ Virtualization]]
 * [[Quiz 3 ‐ Command Line]]
+* [[Quiz 4 ‐ OS Security]]
