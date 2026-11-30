@@ -116,4 +116,4 @@ For the upcoming **Lab 6** assignment, reconnaissance and planning are strictly 
 
 ---
 *Wiki page was created with the help of generative AI.*  
-*Raw lecture notes: `missing`
+*Raw lecture notes can be found here: [Lecture_6](https://github.com/viktoryngvi/KnowledgeBase2/blob/main/Raw_Lecture_Notes/Ragnar23_L6.txt)*
