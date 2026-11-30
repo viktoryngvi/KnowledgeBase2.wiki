@@ -125,4 +125,4 @@ How a specific device is identified among billions of connected endpoints:
 
 ---
 *Wiki page was created with the help of generative AI.*  
-*Raw lecture notes: `missing`*
+*Raw lecture notes can be found here: [Lecture_6](https://github.com/viktoryngvi/KnowledgeBase2/blob/main/Raw_Lecture_Notes/Ragnar23_L6.txt)*
