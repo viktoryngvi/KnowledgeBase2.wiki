@@ -115,5 +115,8 @@ For the upcoming **Lab 6** assignment, reconnaissance and planning are strictly 
   3. Cite every source properly using a citation manager (such as **Zotero**) exported in **BibTeX** format.
 
 ---
+Second half of lecture can be found here: [[Lecture 6/7: Computer Networks]]
+
+---
 *Wiki page was created with the help of generative AI.*  
 *Raw lecture notes can be found here: [Lecture_6](https://github.com/viktoryngvi/KnowledgeBase2/blob/main/Raw_Lecture_Notes/Ragnar23_L6.txt)*
