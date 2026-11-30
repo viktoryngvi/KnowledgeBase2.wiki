@@ -8,6 +8,7 @@
 * [[Lecture 3: Command Line Interface]]
 * [[Lecture 4: Operating Systems]]
 * [[Lecture 5: Cryptography]]
+* [[Lecture 6: Open Source Intelligence]]
 
 #### Notes from Lab assignments
 * [Lab1: Patch Management](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab1:-Patch-Management)
