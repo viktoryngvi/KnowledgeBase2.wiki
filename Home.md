@@ -7,6 +7,7 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * [[Lecture 4: Operating Systems]]
 * [[Lecture 5: Cryptography]]
 * [[Lecture 6: Open Source Intelligence]]
+  * [[Lecture 6/7: Computer Networks]]
 
 ## Terminology
 * [[Glossary Index]]
