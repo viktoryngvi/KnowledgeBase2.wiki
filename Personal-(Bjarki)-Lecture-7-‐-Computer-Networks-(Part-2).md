@@ -439,12 +439,14 @@ required, 445 blocked at the boundary.
 
 ### Interacting with the text-based protocols
 **SMTP (Raw Interaction)**
+
 <img width="511" height="273" alt="image" src="https://github.com/user-attachments/assets/555bc214-e1ed-4477-a17f-811f451b6177" />
 
 * the MAIL FROM: isn't actually who the mail is from, by doing this you can write your own header fields to impersonate someone, the headers can be written in the subject for example
 
 ### SMB
 SMB is a binary protocol, but has simple text-based clients similar to FTP.
+
 <img width="504" height="282" alt="image" src="https://github.com/user-attachments/assets/d12c2e26-5e40-4593-8f87-a3e3569c2741" />
 
 ---
@@ -498,23 +500,27 @@ destination
 
 ### Connectivity & Path (Layer 3)
 **ping** & **traceroute**
+
 <img width="524" height="299" alt="image" src="https://github.com/user-attachments/assets/6e1e40e9-8a31-4507-9ae4-eeab32b8d7de" />
 
 ### CLI Tools: Interfaces (L2/3)
 **ip addr**
 **ip route**
 **ip neigh**
+
 <img width="533" height="301" alt="image" src="https://github.com/user-attachments/assets/355738e4-c1ab-45a4-af2a-dbd450474e2b" />
 
 ### CLI Tools: Sockets & DNS (L4/L7)
 **ss**
 **dig**: asks about mail servers, what is a mail sent to?
 **nslookup**: simpler then dig
+
 <img width="528" height="287" alt="image" src="https://github.com/user-attachments/assets/f7224484-f7f7-483e-9f6e-5574f34fa6e0" />
 
 ### CLI Tools: Security & Debugging
 **writeshark / tcpdump / tshask**
 **nmap**: is typically with the right flags seen as running an attack, can be used to check which addresses answer on the subnet and which ports are open, also useful to see which ssh version is run on the machine, attackers could exploit older versions
+
 <img width="527" height="300" alt="image" src="https://github.com/user-attachments/assets/28f12e6b-f892-4a03-ba32-95d0b1f48887" />
 
 ### CLI Tools: Talking to Services
@@ -523,6 +529,7 @@ destination
 **smbclient**
 **etlnet / nc**
 **mosquitto_sub**
+
 <img width="540" height="317" alt="image" src="https://github.com/user-attachments/assets/cd53c535-86bc-4970-a572-e9fe1eb05598" />
 
 
@@ -633,3 +640,60 @@ DNS answers carry no authentication: whoever answers first is believed.
 ```
 SMTP does not check that the sender may use the domain in `From:`.
 ```
+
+---
+
+# Lab 7 - Method Note
+# Method Note — Lab \7: \Network Scanning
+
+<!--
+HOW TO USE THIS TEMPLATE
+  - Replace every <angle-bracket> placeholder.
+  - Keep it SHORT: this is a record of HOW you did the lab, not a report.
+    One line per command is enough. Delete these HTML comments before submitting.
+  - Submit this file as  method_note.md  alongside your flags/answer on Canvas.
+-->
+
+**Course:** T-401-ICYB — Introduction to Cyber Security
+**Lab:** \7 — \Network Scanning
+**Seed:** \<your seed>
+**Group members:** \<Name 1 (id)>, \<Name 2 (id)>, \<Name 3 (id)>, \<Name 4 (id)>
+
+---
+
+## 1. Summary
+<!-- 1–2 sentences: what you set out to do and whether you succeeded. -->
+\<e.g. We snapshotted the forest, ran the mutator, and produced the Deleted/Changed/Created lists; the verifier accepted all three.>
+
+## 2. Commands used
+<!--
+For each meaningful command, give:
+  - the command (as you actually ran it),
+  - what it does (one line),
+  - why you used it here / what it revealed,
+  - (if applicable) the vulnerability or weakness it exploits.
+Add or remove rows as needed. "Vulnerability" is often N/A for tooling labs
+(e.g. Lab 3/4) and IS relevant for exploitation labs (e.g. Lab 5).
+-->
+
+| # | Command | What it does | Why / what it revealed | Vulnerability exploited (or N/A) |
+|---|---------|--------------|------------------------|----------------------------------|
+| 1 | `<command>` | `<one-line description>` | `<why you ran it here>` | `<N/A or the weakness>` |
+| 2 | `<command>` | `<...>` | `<...>` | `<...>` |
+| 3 | `<command>` | `<...>` | `<...>` | `<...>` |
+<!-- ...add rows... -->
+
+## 3. Reproduce it
+<!--
+A short, ordered list (or a small script) that a TA could follow to reproduce
+your result from the downloaded artifact. Keep it copy-pasteable.
+-->
+```bash
+# <step 1>
+# <step 2>
+# <step 3>
+```
+
+## 4. Notes / what tripped you up (optional)
+<!-- Anything worth recording: a dead end, a gotcha, a tool you learned. -->
+\<optional>
