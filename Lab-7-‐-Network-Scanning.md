@@ -1,38 +1,4 @@
 # Lab 7 - Method Note
-# Method Note — Lab \7: \Network Scanning
-
-# Lab 7 - Method Note
-# Method Note — Lab \7: \Network Scanning
-
-<!--
-HOW TO USE THIS TEMPLATE
-  - Replace every <angle-bracket> placeholder.
-  - Keep it SHORT: this is a record of HOW you did the lab, not a report.
-    One line per command is enough. Delete these HTML comments before submitting.
-  - Submit this file as  method_note.md  alongside your flags/answer on Canvas.
--->
-
-**Course:** T-401-ICYB — Introduction to Cyber Security
-**Lab:** \7 — \Network Scanning
-**Seed:** \<your seed>
-**Group members:** \olis25, \bjarkii20, \thorbjorg25, \massimiliano26
-
----
-
-## 1. Summary
-<!-- 1–2 sentences: what you set out to do and whether you succeeded. -->
-\<e.g. We snapshotted the forest, ran the mutator, and produced the Deleted/Changed/Created lists; the verifier accepted all three.>
-
-## 2. Commands used
-<!--
-For each meaningful command, give:
-  - the command (as you actually ran it),
-  - what it does (one line),
-  - why you used it here / what it revealed,
-  - (if applicable) the vulnerability or weakness it exploits.
-Add or remove rows as needed. "Vulnerability" is often N/A for tooling labs
-(e.g. Lab 3/4) and IS relevant for exploitation labs (e.g. Lab 5).
--->
 
 | # | Command | What it does | Why / what it revealed | Vulnerability exploited (or N/A) |
 |---|---------|--------------|------------------------|----------------------------------|
