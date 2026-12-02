@@ -10,6 +10,7 @@
 * [[Lecture 5: Cryptography]]
 * [[Lecture 6: Open Source Intelligence]]
   * [[Lecture 6/7: Computer Networks]]
+* [[Lecture 7 ‐ Computer Networks (Part 2)]]
 * [[Lecture 8 ‐ Web Security]]
 
 #### Notes from Lab assignments
