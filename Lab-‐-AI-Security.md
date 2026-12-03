@@ -12,7 +12,7 @@ It started with the employee receiving an email that appeared to come from the C
 Convinced the request was real, the employee transferred out 15 wire transfers across five local bank accounts. This was only discovered roughly a week later when the employee checked in with Arup’s head office.
 
 
-**Why this stood out: ** Instead of relying on a single voice note or static image, scammers staged a live group video call where familiar faces and voices backed up the instructions.
+**Why this stood out:**  Instead of relying on a single voice note or static image, scammers staged a live group video call where familiar faces and voices backed up the instructions.
 
 
 **How this can be prevented:** A sort o'f phone confirmation can be done if an employee requests their location and, if it’s a valid workplace belonging to the company, they can call to that building to make sure the meeting on screen is real. Or check the company’s base or servers if there is an actual meeting scheduled. Those will have to be official then, in that case.
