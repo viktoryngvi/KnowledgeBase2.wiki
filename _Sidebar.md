@@ -13,6 +13,7 @@
 * [[Lecture 7 ‐ Computer Networks (Part 2)]]
 * [[Lecture 8 ‐ Web Security]]
 * [[Lecture 9 - AI Security]]
+* [[Lecture 9 -- Personal Notes]]
 
 #### Notes from Lab assignments
 * [Lab1: Patch Management](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab1:-Patch-Management)
