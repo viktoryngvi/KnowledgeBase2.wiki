@@ -16,6 +16,9 @@
 * * [[Further Studies ‐ 2024 Hong Kong Deepfake scam]]
 * [[Lab 9 ‐‐ Personal Notes]]
 
+### Further Studies
+* [Lab 9 ‐ AI Security]
+
 #### Notes from Lab assignments
 * [Lab1: Patch Management](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab1:-Patch-Management)
 * [Lab2: Virtualization](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab2:-Virtualization)
