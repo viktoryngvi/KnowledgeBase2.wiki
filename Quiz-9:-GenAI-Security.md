@@ -2,7 +2,7 @@
 1. From an architectural perspective, why do standard sanitisation methods (like Regex filtering) often fail to prevent Prompt Injection?
 ```
 The system uses "in-band" signalling: user data and developer instructions share one channel.
-````
+```
 
 2. The model asks for a tool, the tool runs, and its output re-enters the window. What ends that loop?
 ```
