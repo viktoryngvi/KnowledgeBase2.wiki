@@ -17,6 +17,7 @@
 * [[Lab 9 ‐‐ Personal Notes]]
 
 ### Further Studies
+* [[Lab 1 ‐ Morris Worm, Citibank heist, Melissa Email Worm]]
 * [[Lab 9 ‐ AI Security]]
 
 #### Notes from Lab assignments
