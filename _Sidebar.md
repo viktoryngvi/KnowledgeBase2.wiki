@@ -15,7 +15,8 @@
 * [[Lecture 9 - AI Security]]
 * * [[Further Studies ‐ 2024 Hong Kong Deepfake scam]]
 * [[Lecture 10: Binary Exploitation]]
-* [[Lab 9 ‐‐ Personal Notes]]
+
+---
 
 ### Further Studies
 * [[Lab 1 ‐ Morris Worm, Citibank heist, Melissa Email Worm]]
@@ -30,6 +31,9 @@
 * [[Lab 6 ‐ Open‐Source Intelligence]]
 * [[Lab 7 ‐ Network Scanning]]
 * [[Lab 8 ‐ Web Exploitation]]
+* [[Lab 9 ‐‐ Personal Notes]]
+
+---
 
 #### Terminology
 * [[Glossary Index]]
@@ -38,6 +42,8 @@
   * [[Threats and malware]]
   * [[Vulnerabilities and Exploits]]
 
+---
+
 #### Online Resources
 * [[Online resources]]
 
@@ -45,6 +51,8 @@
 * [Linux](Linux-Console-Commands)
 * [Windows](Windows-Console-Commands)
 * MacOs
+
+---
 
 #### Contributors
 * [[Contributors]]
