@@ -14,6 +14,7 @@
 * [[Lecture 8 ‐ Web Security]]
 * [[Lecture 9 - AI Security]]
 * * [[Further Studies ‐ 2024 Hong Kong Deepfake scam]]
+* [[Lecture 10: Binary Exploitation]]
 * [[Lab 9 ‐‐ Personal Notes]]
 
 ### Further Studies
