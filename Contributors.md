@@ -5,4 +5,4 @@
 | Ragnar Már Róbertsson | ragnar23 | CupOfCake |
 | Viktor Yngvi Ísaksson  | viktori25 | viktoryngvi |
 | Bjarki Þór Ívarsson | bjarkii20 | bjarkiivars |
-| x | x | x |
+| Ólafur Hafstein | olafurh24 | IcelandicBoy |
