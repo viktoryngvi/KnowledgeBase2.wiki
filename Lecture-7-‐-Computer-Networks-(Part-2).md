@@ -646,22 +646,6 @@ SMTP does not check that the sender may use the domain in `From:`.
 # Lab 7 - Method Note
 # Method Note — Lab \7: \Network Scanning
 
-# Lab 7 - Method Note
-# Method Note — Lab \7: \Network Scanning
-
-<!--
-HOW TO USE THIS TEMPLATE
-  - Replace every <angle-bracket> placeholder.
-  - Keep it SHORT: this is a record of HOW you did the lab, not a report.
-    One line per command is enough. Delete these HTML comments before submitting.
-  - Submit this file as  method_note.md  alongside your flags/answer on Canvas.
--->
-
-**Course:** T-401-ICYB — Introduction to Cyber Security
-**Lab:** \7 — \Network Scanning
-**Seed:** \<your seed>
-**Group members:** \olis25, \bjarkii20, \thorbjorg25, \massimiliano26
-
 ---
 
 ## 1. Summary
@@ -942,7 +926,6 @@ flag L7FLAG{telnet_d3fault_adm1n_pwn}
 
 ## curl -i -s http://10.137.0.11/system.ini
 
-## 
 
 
 
