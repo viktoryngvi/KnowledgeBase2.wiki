@@ -39,7 +39,7 @@ Welcome to the KnowledgeBase2 wiki! <br>
 ---
 
 ## TODO
-* Óli: Add further studies
+*~~Óli: Add further studies~~
 * Bjarki: Finish the remaining further studies
 * * Content: Remove public info
 * * Process: Add process
