@@ -36,6 +36,7 @@
 * [[Lab 7 ‐ Network Scanning]]
 * [[Lab 8 ‐ Web Exploitation]]
 * [[Lab 9 ‐‐ Personal Notes]]
+* [[Lab 10 ‐ Binary Exploitation]]
 
 ---
 
