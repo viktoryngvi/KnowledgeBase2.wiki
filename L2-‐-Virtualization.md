@@ -3,7 +3,7 @@
 exploit, what can they reveal, and how do they
 challenge isolation between VMs?
 
-*Can you trust a container image? How could an
+* Can you trust a container image? How could an
  image be compromised before it runs? What can
  provenance, signatures, version pinning, and
  scanning protect against – and what might they
@@ -12,16 +12,21 @@ challenge isolation between VMs?
 ============================================
 
 All 3 are hardware-level security vulnerabilities involving modern CPUs. They exploit something called speculative execution or out-of-order execution, but in different ways.
+
 Important to know first: CPU isolation. Physical server running two virtual machines. The hypervisor is responsible for keeping the virtual machines separate, ideally VM 1 cannot access VM 2’s memory and vice versa and neither can access the hypervisor’s protected memory. But problem: even though the software enforces those boundaries, the VMs may share the same physical CPU resources. 
-Meltdown: exploits speculative execution and a flaw in in how certain Intel CPUs handled permission checks during out-of-order execution. Simplified: Normally, an application is not allowed to read protected kernel memory. But Meltdown demonstrated that an attacker could cause a CPU to temporarily access data it should not be allowed to access before the permission violation was fully handled. 
+
+**Meltdown**: exploits speculative execution and a flaw in in how certain Intel CPUs handled permission checks during out-of-order execution. Simplified: Normally, an application is not allowed to read protected kernel memory. But Meltdown demonstrated that an attacker could cause a CPU to temporarily access data it should not be allowed to access before the permission violation was fully handled. 
+
 It can reveal
 •	Operating system kernel memory
 •	Passwords and other sensitive information stored in memory
 •	Other data that should be protected by memory access permissions
 VM Isolation: On affected systems, Meltdown could allow an attacker running unprivileged code to read privileged memory, including memory  belonging to the host operating system. A compromised host or hypervisor can potentially expose information belonging to multiple VMs. 
+
 An important distinction: Meltdown's original impact was primarily on isolation between user applications and the operating system kernel, rather than a universal ability for one VM to read another VM's memory directly.
 
-Spectre: exploits branch prediction and speculative execution. Modern CPUs try to predict which instructions a program will execute next so they can work faster instead of waiting for every decision to be resolved. A CPU might predict that user_is_authorized is true and begin executing the instructions inside the condition before it knows the actual result. Spectre tricks CPU into making incorrect predictions, potentially causing it to temporarily execute instructions that access sensitive information. Even if the CPU later discards the speculative results, traces can remain in the CPU cache. An attacker can measure those traces to infer the secret data.
+
+**Spectre**: exploits branch prediction and speculative execution. Modern CPUs try to predict which instructions a program will execute next so they can work faster instead of waiting for every decision to be resolved. A CPU might predict that user_is_authorized is true and begin executing the instructions inside the condition before it knows the actual result. Spectre tricks CPU into making incorrect predictions, potentially causing it to temporarily execute instructions that access sensitive information. Even if the CPU later discards the speculative results, traces can remain in the CPU cache. An attacker can measure those traces to infer the secret data.
 It can reveal:
 •	Passwords and authentication information
 •	Sensitive application data
@@ -29,7 +34,7 @@ It can reveal:
 •	Potentially privileged information, depending on the attack and processor 
 VM Isolation: Say that two customers share same physical server. A spectre attack can potentially exploit shared CPU prediction mechanisms to influence a victim’s speculative execution and leak information across security boundaries. In other words, an attack on one VM may be able to obtain information from another VM under suitable conditions. And unlike Meltdown, Spectre can affect a much wider range of processors, including Intel, AMD, ARM processors.
 
-Downfall: it exploits a particular CPU instruction called GATHER, used by Intel processors to collect data from multiple memory locations. The problem involves internal CPU register buffers, they temporarily hold data while CPU processes instructions. Under certain circumstances, GATHER can expose data left behind in these internal buffers by previous operations. An attacker can exploit this behavior to retrieve information that should belong to another security domain. 
+**Downfall**: it exploits a particular CPU instruction called GATHER, used by Intel processors to collect data from multiple memory locations. The problem involves internal CPU register buffers, they temporarily hold data while CPU processes instructions. Under certain circumstances, GATHER can expose data left behind in these internal buffers by previous operations. An attacker can exploit this behavior to retrieve information that should belong to another security domain. 
 What it can reveal:
 •	Cryptographic keys
 •	Passwords and other sensitive information
@@ -56,7 +61,7 @@ Provenance can protect against:
 What it might miss: An image can have legitimate provenance and still contain malicious code. For example, the original source code might already have been compromised. Provenance tells you about the origin and build process. It doesn't automatically prove that the software is harmless.
 
 
-Signatures: helps verify the authenticity and integrity of an image. 
+**Signatures**: helps verify the authenticity and integrity of an image. 
 1.	Developer creates an image
 2.	Developer signs the image
 3.	You download the image
@@ -72,7 +77,7 @@ What it might miss:
 •	Signature is still valid!
 
 
-Version Pinning: specifying exactly which version of an image or dependency you want to use. Example: FROM ubuntu: 24.04
+**Version Pinning:** specifying exactly which version of an image or dependency you want to use. Example: FROM ubuntu: 24.04
 Can protect against:
 •	Unexpected changes to image versions
 •	Unexpected updates to dependencies 
@@ -82,7 +87,7 @@ What it might miss:
 Pinning an image does not make it secure. You can pin an image that that already contains a vulnerability. You will continue to use that version until you deliberately update it. This is why version pinning needs to be combined with regular security updates.
 
 
-Scanning: inspects an image contents, including installed packages and dependencies. 
+**Scanning:** inspects an image contents, including installed packages and dependencies. 
 They look for:
 •	Known vulnerabilities (CVEs)
 •	Outdated software
