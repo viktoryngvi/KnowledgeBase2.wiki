@@ -23,6 +23,7 @@
 * [[L3 ‐ CLI]]
 * [[L4 ‐ OS]]
 * [[L5 ‐ Cryptography]]
+* [[L6 ‐ OSINT OPSEC & Computer Networks]]
 * [[L9 ‐ AI Security]]
 
 #### Notes from Lab assignments
