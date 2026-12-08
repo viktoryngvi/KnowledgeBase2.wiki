@@ -12,7 +12,7 @@ Further Studies
 
 The are two checks that could have been made.
 
-**A.	Private key strength validation. **
+**A.	Private key strength validation.**
 
 The CA should verify that the generated private key has sufficient randomness and falls within the valid cryptographic range. For example, eMudhra used ECDSA P-384:
 
@@ -35,7 +35,7 @@ The CA should also compare:
 
 If they don’t match, something went wrong during key generation or transfer. Either of those checks would have caught the problem.
 
-**Why it wasn’t caught? **Several reasons:
+**Why it wasn’t caught?**Several reasons:
 
 •	No mandatory requirement to check the private-key-strength for CA keys
 
@@ -67,7 +67,7 @@ It compensates using:
 •	Strong master passwords: increase the number of possible guesses
 
 
-**Cryptographic private key	**		**Password manager master password**
+**Cryptographic private key**		        **Password manager master password**
 Should have high randomness		          often human-generated
 Weak keys can be guessed directly		  Guessing is deliberately slowed down
 Relies heavily on secure key generation	          Relies on key derivation and password strength
