@@ -1,5 +1,6 @@
 Welcome to the KnowledgeBase2 wiki! <br>
 
+
 ## Lecture notes
 * [[Lecture 1:  Introduction to Cyber Security]]
 * [[Lecture 2: Virtualization]]
@@ -11,7 +12,6 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * [[Lecture 7 ‐ Computer Networks (Part 2)]]
 * [[Lecture 8 ‐ Web Security]]
 * [[Lecture 9 - AI Security]]
-* * [[Further Studies ‐ 2024 Hong Kong Deepfake scam]]
 * [[Lecture 10: Binary Exploitation]]
 
 ## Terminology
