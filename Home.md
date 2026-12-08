@@ -35,3 +35,14 @@ Welcome to the KnowledgeBase2 wiki! <br>
 * [[Quiz 3 ‐ Command Line]]
 * [[Quiz 4 ‐ OS Security]]
 * [[Quiz 5 ‐ Cryptography]]
+
+---
+
+## TODO
+* Óli: Add further studies
+* Bjarki: Finish the remaining further studies
+* * Content: Remove public info
+* * Process: Add process
+* * Online Resource Library: Add external sources to further studies
+* Viktor: Add Lecture 1, 2, 3
+* * Glossary: Add to the glossary table
