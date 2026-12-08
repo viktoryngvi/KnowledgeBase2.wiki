@@ -25,6 +25,7 @@
 * [[L5 ‐ Cryptography]]
 * [[L6 ‐ OSINT OPSEC & Computer Networks]]
 * [[L9 ‐ AI Security]]
+* [[Lab 10 ‐ Binary Exploitation]]
 
 #### Notes from Lab assignments
 * [Lab1: Patch Management](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab1:-Patch-Management)
@@ -36,7 +37,7 @@
 * [[Lab 7 ‐ Network Scanning]]
 * [[Lab 8 ‐ Web Exploitation]]
 * [[Lab 9 ‐‐ Personal Notes]]
-* [[Lab 10 ‐ Binary Exploitation]]
+
 
 ---
 
