@@ -21,6 +21,7 @@
 * [[L1 ‐ Morris Worm, Citibank heist, Melissa Email Worm]]
 * [[L2 ‐ Virtualization]]
 * [[L3 ‐ CLI]]
+* [[L4 ‐ OS]]
 * [[L9 ‐ AI Security]]
 
 #### Notes from Lab assignments
