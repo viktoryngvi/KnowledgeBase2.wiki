@@ -1,4 +1,5 @@
 Further Studies
+
 •	The eMudhra keys were valid for about eighteen months before anyone noticed. What check would have caught a one-byte private key at issuance, and why does no authority appear to run it?
 
 •	Why is a password manager’s master password not subject to the work-factor argument in the same way?
