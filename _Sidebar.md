@@ -22,6 +22,7 @@
 * [[L2 ‐ Virtualization]]
 * [[L3 ‐ CLI]]
 * [[L4 ‐ OS]]
+* [[L5 ‐ Cryptography]]
 * [[L9 ‐ AI Security]]
 
 #### Notes from Lab assignments
