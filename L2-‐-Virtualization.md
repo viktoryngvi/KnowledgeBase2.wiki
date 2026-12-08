@@ -19,8 +19,11 @@ Important to know first: CPU isolation. Physical server running two virtual mach
 
 It can reveal
 •	Operating system kernel memory
+
 •	Passwords and other sensitive information stored in memory
+
 •	Other data that should be protected by memory access permissions
+
 VM Isolation: On affected systems, Meltdown could allow an attacker running unprivileged code to read privileged memory, including memory  belonging to the host operating system. A compromised host or hypervisor can potentially expose information belonging to multiple VMs. 
 
 An important distinction: Meltdown's original impact was primarily on isolation between user applications and the operating system kernel, rather than a universal ability for one VM to read another VM's memory directly.
