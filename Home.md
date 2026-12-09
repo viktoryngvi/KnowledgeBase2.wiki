@@ -51,7 +51,7 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | [[Lecture 8 ‐ Web Security]] | Further Missing | Quiz missing |
 | [[Lecture 9 - AI Security]] | [L9 ‐ AI Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L9-%E2%80%90-AI-Security) | Quiz Missing | 
 | [[Lecture 10: Binary Exploitation]] | [L10 ‐ Binary Exploitation](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L10-%E2%80%90-Binary-Exploitation) | Quiz Missing|
-| L11 Missing | Further Missing | Quiz Missing |
+| [[Lecture 11 - Principles of Defense]] | Further Missing | Quiz Missing |
 | L12 Missing | Further Missing | Quiz Missing |
 | [[Lecture 13 - AI Agents]] | Further Missing | [[Quiz 13 - AI Agents]] |
 
