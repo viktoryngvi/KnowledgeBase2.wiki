@@ -1,37 +1,35 @@
 ## Lecture 1:
-Attack Surface: er heildin af mögulegum veikleikum sem er hægt að gera árás á kerfið, hvort það sé Digital, Physical eða mannlegir veikleikar.
-CIA skipti markmiðum tölvuöryggis í 3 megin markmið sem voru Confidentiality, Integrity og Availability.
+Attack Surface: is the entirety of possible vulnerabilities through which a system can be attacked, whether they are Digital, Physical or human vulnerabilities.
+
+CIA divides the objectives of computer security into 3 main objectives, which are Confidentiality, Integrity and Availability.
 - Confidentiality: Preventing unauthorized disclosure.
 - Integrity: Preventing unauthorized modification or forgery.
 - Availability: Keeping systems and data usable when needed.
 
-Það eru líka margar leiðir til að takmarka Attack surface sem er eiginlega bara að fara í gegnum þesar reglur.
+There are also many ways to limit the Attack surface, which essentially involves going through these rules.
 
-Cyber Defence Snýst um að Koma í veg fyrir árásir með því að greina hana, bregðast við og að takmarka skaðann (Attack surface reduction). Maður getur gert það með því að sjá fyrir árásinar og finna veikleika í kerfinu áður en utanaðkomadi aðillar finna þá.
+Cyber Defence is about preventing attacks by detecting them, responding to them and limiting the damage (Attack surface reduction). This can be done by anticipating attacks and finding vulnerabilities in the system before external parties find them.
 
-Design Principles: mikilvæg design principles eru til dæmis Least privilege: þar sem notandinn fær aðeins þær heimildir sem hann þarf, 
+Design Principles: important design principles include, for example, Least privilege: where the user only receives the permissions they need,
 
-Fail-safe defaults: banna sjálfgefið nema annað er tekið fram og svo defence in depth: sem er að betrumbæta vörnina sína yfir heildina t.d. firewall og Lykilorð.
+Fail-safe defaults: deny by default unless otherwise specified, and then defence in depth: which involves improving the overall defence, e.g. firewall and passwords.
 
-Það eru nokkrar tegundir af Malware Mechanisms:
-- Worm: forrit sem dreifir sér á milli tölva.
-- Trojan: forrit sem fylgir með venjulegum forritum.
-- Ransomware: notar dulkóðun til að kúa pening frá eigendum.
-- Persistance: Forrit sem haldast í vélinni þrátt fyrir endurræsingu á vélinni
-- Command and control: Forrit sem leyfir utanaðkomandi stýringu á vélinni með fjarstjórnun.
+There are several types of Malware Mechanisms:
+- Worm: a program that spreads between computers.
+- Trojan: a program that comes with regular programs.
+- Ransomware: uses encryption to extort money from owners.
+- Persistence: programs that remain on the machine despite restarting the machine.
+- Command and control: programs that allow external control of the machine through remote access.
 
-##### Categories of computer security threats:
+## Categories of computer security threats:
 - Unauthorised access
 - Unauthorised modification
 - Unauthorised disclosure
 - Denial of Authorized Access
 - Forgery
-- Repudiation - where the integrity of an asset can be
-- disputed
+- Repudiation - where the integrity of an asset can be disputed
 - Spoofing - masquerading as a legitimate entity
 
-###### CVE Common Vulnerabilities and Exposures:
-- CVE(Common Vulnerabilities and Exposures) Skrá yfir opinber þekkt vulnerability
-- CVSS(Common Vulnerability Scoring System) alvarleikamat á bilinu 0-10
-
- ## Gæti gert eitthvað um þekktar árásir
+## CVE Common Vulnerabilities and Exposures:
+- CVE(Common Vulnerabilities and Exposures) A registry of publicly known vulnerabilities.
+- CVSS(Common Vulnerability Scoring System) Severity assessment on a scale of 0-10.
