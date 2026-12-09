@@ -4,7 +4,7 @@
 | **Section** |
 | ---- |
 | 1. [Introduction](#Introduction) |
-| 2. [Daily takeaway](#Daily-takeaway) |
+| 2. [Lectures, Takeaway, Quizzes](#Daily-takeaway) |
 | 3. [Terminology](#Terminology)|
 | 4. [Online Resources](#Online-Resources) |
 | 5. [Tools & Commands](#Tools-&-Commands) |
@@ -38,16 +38,16 @@ Online resources are intended as additional reading material that can be used to
 ## Daily-takeaway
 | **Lecture Notes** | **Further Studies** | **Quiz Question / Answers** | 
 | ---- | ---- | ---- |
-| [[Lecture 1:  Introduction to Cyber Security]] | [L1 ‐ Morris Worm, Citibank heist, Melissa Email Worm](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L1-%E2%80%90-Morris-Worm%2C-Citibank-heist%2C-Melissa-Email-Worm)| [[Quiz 1 - Introduction ]]|
-| [[Lecture 2: Virtualization]] | [L2 ‐ Virtualization](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L2-%E2%80%90-Virtualization)| [[Quiz 2 - Virtualization]] |
-| [[Lecture 3: Command Line Interface]] | [[L3 - CLI]]| [[Quiz 3 - Command Line]] |
-| [[Lecture 4: Operating Systems]] | [[L4 - OS]] | [[Quiz 4 - OS Security]] |
-| [[Lecture 5: Cryptography]] | [[L5 - Cryptography]]| [[Quiz 5 - Cryptography]] |
-| [[Lecture 6: Open Source Intelligence]] | [[L6 - OSINT OPSEC & Computer Networks]] | Missing |
+| [[Lecture 1:  Introduction to Cyber Security]] | [L1 ‐ Morris Worm, Citibank heist, Melissa Email Worm](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L1-%E2%80%90-Morris-Worm%2C-Citibank-heist%2C-Melissa-Email-Worm)| [Quiz 1 ‐ Introduction](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-1-%E2%80%90-Introduction)|
+| [[Lecture 2: Virtualization]] | [L2 ‐ Virtualization](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L2-%E2%80%90-Virtualization)| [Quiz 2 ‐ Virtualization](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-2-%E2%80%90-Virtualization) |
+| [[Lecture 3: Command Line Interface]] | [L3 ‐ CLI](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L3-%E2%80%90-CLI)| [Quiz 3 ‐ Command Line](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-3-%E2%80%90-Command-Line) |
+| [[Lecture 4: Operating Systems]] | [L4 ‐ OS](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L4-%E2%80%90-OS) | [Lab4: Monitoring, Logging & Reporting](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab4:-Monitoring;-Logging-&-Reporting) |
+| [[Lecture 5: Cryptography]] | [Lab 5 - Privilege Escalation](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab-5---Privilege-Escalation) | [L5 ‐ Cryptography](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L5-%E2%80%90-Cryptography) |
+| [[Lecture 6: Open Source Intelligence]] | [L6 ‐ OSINT OPSEC & Computer Networks](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L6-%E2%80%90-OSINT-OPSEC-%26-Computer-Networks) | [[Quiz 6 - OSINT OPSEC & Computer Networks]] |
 | [[Lecture 7 ‐ Computer Networks (Part 2)]] | Further missing | Quiz Missing | 
 | [[Lecture 8 ‐ Web Security]] | Further Missing | Quiz missing |
-| [[Lecture 9 - AI Security]] | [[L9 - AI Security]] | Quiz Missing | 
-| [[Lecture 10: Binary Exploitation]] | [[L10 - Binary Exploitation]]| Quiz Missing|
+| [[Lecture 9 - AI Security]] | [L9 ‐ AI Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L9-%E2%80%90-AI-Security) | Quiz Missing | 
+| [[Lecture 10: Binary Exploitation]] | [L10 ‐ Binary Exploitation](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L10-%E2%80%90-Binary-Exploitation) | Quiz Missing|
 | L11 Missing | Further Missing | Quiz Missing |
 | L12 Missing | Further Missing | Quiz Missing |
 
