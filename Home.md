@@ -33,6 +33,9 @@ The intention of this is to be used for practice as the exam approaches.
 Terminology acts as a quick reference to understand concepts and terms that may not be self-explanatory.
 Online resources are intended as additional reading material that can be used to further our understanding of the material or interesting reads in-case we want to delve further.
 
+### Sidebar - Navigation bar
+In the sidebar material can also be accessed as indexed for quick viewing, while the homepage acts with more structure for ease of viewing. 
+
 ---
 
 ## Daily-takeaway
@@ -50,6 +53,7 @@ Online resources are intended as additional reading material that can be used to
 | [[Lecture 10: Binary Exploitation]] | [L10 ‐ Binary Exploitation](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L10-%E2%80%90-Binary-Exploitation) | Quiz Missing|
 | L11 Missing | Further Missing | Quiz Missing |
 | L12 Missing | Further Missing | Quiz Missing |
+| [[Lecture 13 - AI Agents]] | Further Missing | Quiz Missing |
 
 ---
 
