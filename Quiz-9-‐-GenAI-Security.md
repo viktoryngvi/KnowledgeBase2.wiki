@@ -37,6 +37,6 @@
 
       Answer:
 
-   A smaller model that classifies each input as adversarial or benign
+      A smaller model that classifies each input as adversarial or benign
 
-   Scanning the output deterministically (PII, malware) before it reaches the user. 
+      Scanning the output deterministically (PII, malware) before it reaches the user. 
