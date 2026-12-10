@@ -64,6 +64,7 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | [[Design principles and access]] |
 | [[Threats and malware]] |
 | [[Vulnerabilities and Exploits]] |
+| [[8 - Web Security]] |
 
 ---
 
