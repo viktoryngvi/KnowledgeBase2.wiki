@@ -30,8 +30,7 @@ Teacher provided link: [Teacher link (maybe don't click)?](https://giovanniapruz
 
 * Showing the constant increase and it doesn't seem to be stopping
 
-<img width="626" height="298" alt="image" src="https://github.com/user-
-attachments/assets/a23ce8d5-f974-4808-8167-15b98873ff81" />
+<img width="626" height="298" alt="image" src="https://github.com/user-attachments/assets/a23ce8d5-f974-4808-8167-15b98873ff81" />
 
 * Counter to phishing is to maintain a blocklist
   * List of URLs that are known to be malicious
