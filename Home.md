@@ -54,7 +54,7 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | [[Lecture 11 - Principles of Defense]] | Further Missing | [[Quiz 11 - Principles of Defence]] |
 | L12 Missing | Further Missing | Quiz Missing |
 | [[Lecture 13 - AI Agents]] | Further Missing | [[Quiz 13 - AI Agents]] |
-
+| [[Lecture 14 - Phishing]] | Further Missing | Quiz Missing |
 ---
 
 ## Terminology
