@@ -49,7 +49,7 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | [[Lecture 6: Open Source Intelligence]] | [L6 ‐ OSINT OPSEC & Computer Networks](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L6-%E2%80%90-OSINT-OPSEC-%26-Computer-Networks) | [[Quiz 6 - OSINT OPSEC & Computer Networks]] |
 | [[Lecture 7 ‐ Computer Networks (Part 2)]] | [[L7 - Computer Networking]] | [[Quiz 7 ‐ Network Security]] | 
 | [[Lecture 8 ‐ Web Security]] | Further Missing | Quiz missing |
-| [[Lecture 9 - AI Security]] | [L9 ‐ AI Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L9-%E2%80%90-AI-Security) | Quiz Missing | 
+| [[Lecture 9 - AI Security]] | [L9 ‐ AI Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L9-%E2%80%90-AI-Security) | [[Quiz 9 ‐ GenAI Security]] | 
 | [[Lecture 10: Binary Exploitation]] | [L10 ‐ Binary Exploitation](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L10-%E2%80%90-Binary-Exploitation) | Quiz Missing|
 | [[Lecture 11 - Principles of Defense]] | Further Missing | [[Quiz 11 - Principles of Defence]] |
 | L12 Missing | Further Missing | Quiz Missing |
