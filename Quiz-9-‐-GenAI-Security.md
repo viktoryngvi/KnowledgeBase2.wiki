@@ -35,7 +35,7 @@
 
 10. Which of the following are architectural "Guardrails" rather than just prompt engineering? (Select all that apply)
 
-   Answer:
+      Answer:
 
    A smaller model that classifies each input as adversarial or benign
 
