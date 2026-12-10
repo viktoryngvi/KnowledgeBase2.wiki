@@ -13,7 +13,7 @@ HTML           ===       The webpage's underlying code
 
 Reputation     ===      The domain's history and reputation
 
-Visual Representation   What the webpage looks like
+Visual Representation  === What the webpage looks like
 
 
 1.	A personal security habit could be to check the URL carefully before inputting any personal information. To keep an eye out for unusual domain names, misspellings or addresses that match the official website. 
