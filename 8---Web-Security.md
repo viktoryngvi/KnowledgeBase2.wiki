@@ -1,0 +1,5 @@
+| Term | Explanation | source |
+| ---- | ---- | ---- |
+| **Cross-site Request Forgery (CSRF)** | web security attack that tricks a user's browser into performing an unwanted action on a website where the user is already authenticated | [L8 Web Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L8---Web-Security) |
+| **Server-Side Request Forgery (SSRF)** | SSRF is a vulnerability that allows an attacker to induce a server-side application to make a request to arbitrary resources chosen by the attacker | [L8 Web Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L8---Web-Security) |
+| Insecure Deserialisation | Insecure Deserialisation occurs when an application deserialises untrusted data without verifying its integrity or contents. | [L8 Web Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L8---Web-Security) |
