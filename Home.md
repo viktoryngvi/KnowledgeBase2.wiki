@@ -48,7 +48,7 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | [[Lecture 5: Cryptography]] | [Lab 5 - Privilege Escalation](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab-5---Privilege-Escalation) | [Quiz 5 ‐ Cryptography](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-5-%E2%80%90-Cryptography) |
 | [[Lecture 6: Open Source Intelligence]] | [L6 ‐ OSINT OPSEC & Computer Networks](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L6-%E2%80%90-OSINT-OPSEC-%26-Computer-Networks) | [[Quiz 6 - OSINT OPSEC & Computer Networks]] |
 | [[Lecture 7 ‐ Computer Networks (Part 2)]] | [[L7 - Computer Networking]] | [[Quiz 7 ‐ Network Security]] | 
-| [[Lecture 8 ‐ Web Security]] | Further Missing | [Quiz 8: Web Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-8:-Web-Security) |
+| [[Lecture 8 ‐ Web Security]] | [[L8 - Web Security]] | [Quiz 8: Web Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-8:-Web-Security) |
 | [[Lecture 9 - AI Security]] | [L9 ‐ AI Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L9-%E2%80%90-AI-Security) | [[Quiz 9 ‐ GenAI Security]] | 
 | [[Lecture 10: Binary Exploitation]] | [L10 ‐ Binary Exploitation](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L10-%E2%80%90-Binary-Exploitation) | [[Quiz 10 - Binary Exploitation and Buffer Overflows]] |
 | [[Lecture 11 - Principles of Defense]] | Further Missing | [[Quiz 11 - Principles of Defence]] |
