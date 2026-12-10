@@ -7,11 +7,11 @@ Further Study Questions
 
 **Detector Feature** **What it examines**
 
-URL                     The webpage's address
+URL            |         The webpage's address
 
-HTML                    The webpage's underlying code
+HTML           |         The webpage's underlying code
 
-Reputation              The domain's history and reputation
+Reputation     |        The domain's history and reputation
 
 Visual Representation   What the webpage looks like
 
