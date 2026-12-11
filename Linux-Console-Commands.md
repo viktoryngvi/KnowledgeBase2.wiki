@@ -39,7 +39,8 @@ Useful options:
 ``` 
 head -n 5 logfile.txt
 tail -n 20 logfile.txt
-tail -f logfile.txt ```
+tail -f logfile.txt 
+```
 head -n 5: Shows the first 5 lines
 tail -n 20: Shows the last 20 lines
 -f: Continuously displays new lines as they are added
