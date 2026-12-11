@@ -177,3 +177,25 @@ IMPORTANT: Be careful when using rm, and recursive delete (rm -r). AKA it delete
 | jq | Reads and processes JSON data | jq '.users' data.json |
 | file | identifies a file's actual type | file totally_not_suspicious_file! |
 | strings | Extracts readable text from binary files | strings program.exe |
+
+Examples of commands:
+
+jq
+
+``` cat data.json | jq '.username' ```
+
+Extracts the value of the username field from JSON data
+
+file
+
+``` file totally_not_suspicious_file! ```
+
+Identifies whether a file, for example, is an executable, PDF, image or text file
+
+strings
+
+``` strings suspicious.exe ```
+
+Extracts readable text from an executable. This can reveal URLs, filenames, error messages, or other clues about potentially malicious software
+
+In terms of cybersecurity, these commands can do malware analysis, examine suspicious files and analysing API responses. 
