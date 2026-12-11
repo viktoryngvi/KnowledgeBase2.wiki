@@ -52,7 +52,7 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | [[Lecture 9 - AI Security]] | [L9 ‐ AI Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L9-%E2%80%90-AI-Security) | [[Quiz 9 ‐ GenAI Security]] | 
 | [[Lecture 10: Binary Exploitation]] | [L10 ‐ Binary Exploitation](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L10-%E2%80%90-Binary-Exploitation) | [[Quiz 10 - Binary Exploitation and Buffer Overflows]] |
 | [[Lecture 11 - Principles of Defense]] | [[L11 - Defense]] | [[Quiz 11 - Principles of Defence]] |
-| L12 Missing | Further Missing | [[Quiz 12 - Threat Modelling]] |
+| L12 Missing | No further study this day | [[Quiz 12 - Threat Modelling]] |
 | [[Lecture 13 - AI Agents]] | [[L13 - AI Agents]] | [[Quiz 13 - AI Agents]] |
 | [[Lecture 14 - Phishing]] | [[L14 ‐ Phishing]] | [[Quiz 14 - Phishing and AI]] |
 ---
