@@ -2,7 +2,7 @@ Indexed Table with overview of all the terminology
 
 ## Table of Contents
 | Chapter |
-| ---- |
+| :--- |
 | [Introduction](#introduction) |
 | [Virtualization](#virtualization) |
 | [CLI](#cli) |
