@@ -2,6 +2,7 @@
 
 ## Table of contents
 1. [Must know](#1-Must-know)
+2. [Navigation and direction commands](#2-Navigation-and-direction-commands)
 
 
 ## 1. Must know
