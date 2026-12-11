@@ -59,12 +59,21 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 
 ## Terminology
 | [[Glossary Index]] |
-| ---- |
-| [[Core concepts and defense]] |
-| [[Design principles and access]] |
-| [[Threats and malware]] |
-| [[Vulnerabilities and Exploits]] |
-| [[8 - Web Security]] |
+| :--- |
+| [Introduction](Glossary-Index#introduction) |
+| [Virtualization](Glossary-Index#virtualization) |
+| [CLI](Glossary-Index#cli) |
+| [OS](Glossary-Index#os) |
+| [Cryptography](Glossary-Index#cryptography) |
+| [OSINT/OPSEC & Computer Networks](Glossary-Index#osintopsec--computer-networks) |
+| [Networks](Glossary-Index#networks) |
+| [Web Security](Glossary-Index#web-security) |
+| [AI Security](Glossary-Index#ai-security) |
+| [Binary Exploitation](Glossary-Index#binary-exploitation) |
+| [Defense](Glossary-Index#defense) |
+| [Threat Modelling](Glossary-Index#threat-modelling) |
+| [AI Agents](Glossary-Index#ai-agents) |
+| [Phishing](Glossary-Index#phishing) |
 
 ---
 
