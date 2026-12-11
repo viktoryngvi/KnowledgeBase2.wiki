@@ -24,6 +24,8 @@ Indexed Table with overview of all the terminology
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
 | Attack surface | The digital/physical/human surfaces attackers can use to perform an attack |  | [[Core concepts and defense]] |
+| Malware Worm | Malware that spreads itself to other computers, often by networks by spreading viruses to their hosts. | CIA Triad, ticks all boxes (Confidentiality, Integrity, Availability) | |
+| Creeper (ARPANET worm) | Considered first worm malware, used PDP-10 system on the TENEX OS, moved through ARPANEt network and spread through connected devices | | | 
 
 --- 
 
