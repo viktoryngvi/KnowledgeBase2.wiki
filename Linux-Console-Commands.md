@@ -21,4 +21,21 @@
 ## 2. Navigation and direction commands
 | Command | What it does | Example |
 | --- | --- | --- |
-| ls | lists files and directories | ls -la |
+| ls | Lists files and directories | ls -la |
+| cd | Changes the current directory | cd /home/user |
+| pwd | Shows current directory | pwd |
+|mkdir | Creates a new directory | mkdir logs |
+
+## 3. Reading and viewing files
+| Command | What it does | Example |
+| --- | --- | --- |
+| cat | Displays entire content of a file | cat passwords.txt |
+| less | Display a file one page at a time | less logfile.txt |
+| more | Displays a file one screen at a time | more logfile.txt |
+| head | Displays the first 10 lines by default | head logfile.txt |
+| tail | Displays the last 10 lines by default | tail logfile.txt |
+
+Useful options:
+``` head -n 5 logfile.txt
+tail -n 20 logfile.txt
+tail -f logfile.txt ```
