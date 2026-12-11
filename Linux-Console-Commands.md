@@ -65,3 +65,14 @@ Searches the filesystem for a file called passwords.txt, suppressing permission 
 
 ``` sort names.txt | uniq ```
 Sorts the lines and removes consecutive duplicates, effectively removing duplicates from the output. 
+
+## 5. Text processing and manipulation
+
+Useful when analysing large amounts of information
+
+| Command | What it does | Example |
+| --- | --- | --- |
+| cut | Extracts specific columns or characters | cut -d: -f1 /user/passwrd |
+| tr | Replaces or deletes characters | tr 'a-z' 'A-Z' |
+| sed | Searches and modifies text | sed 's/old/new/g' users.txt |
+| awk | Processes text using fields and patterns | awk'{print $1}' users.txt |
