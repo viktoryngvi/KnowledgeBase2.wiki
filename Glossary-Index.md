@@ -3,20 +3,20 @@ Indexed Table with overview of all the terminology
 ## Table of Contents
 | Chapter |
 | ---- |
-| [Introduction](#Introduction) |
-| [Virtualization](#Virtualization) |
-| [CLI](#CLI) |
-| [OS](#OS) |
-| [Cryptography](#Cryptography) |
-| [OSINT/OPSEC & Computer Networks](#OSINT/OPSEC-&-Computer-Networks) |
-| [Networks](#Networks) |
-| [Web Security](#Web-Security) |
-| [AI Security](#AI-Security) |
-| [Binary Exploitation](#Binary-Exploitation) |
-| [Defense](#Defense) |
-| [Threat Modelling](#Threat-Modelling) |
-| [AI Agents](#AI-Agents) |
-| [Phishing](#Phishing) |
+| [Introduction](#introduction) |
+| [Virtualization](#virtualization) |
+| [CLI](#cli) |
+| [OS](#os) |
+| [Cryptography](#cryptography) |
+| [OSINT/OPSEC & Computer Networks](#osintopsec--computer-networks) |
+| [Networks](#networks) |
+| [Web Security](#web-security) |
+| [AI Security](#ai-security) |
+| [Binary Exploitation](#binary-exploitation) |
+| [Defense](#defense) |
+| [Threat Modelling](#threat-modelling) |
+| [AI Agents](#ai-agents) |
+| [Phishing](#phishing) |
 
 ---
 
