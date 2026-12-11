@@ -38,4 +38,4 @@
 Useful options:
 ``` head -n 5 logfile.txt
 tail -n 20 logfile.txt
-tail -f logfile.txt ```
+tail -f logfile.txt
