@@ -430,34 +430,3 @@ is guessable.
 | ---- | ---- |
 | Acts as a “Man-in-the-Middle” between your browser and the server.| The open source alternative to Burp.| 
 | Repeater: capture a request, change one parameter, send it, read the reply. Rinse and repeat. | Offers automated scanning. |
-
----
-
-## Further Studies
-* What is **Cross-Site Request Forgery (CSRF)?** How
-does it differ from XSS, how is it mitigated, and
-where does it appear in the OWASP Top 10?
-* What is **Server-Side Request Forgery (SSRF)?** What
-are the potential risks? What are mitigation means
-for it? Where does it appear in the OWASP Top 10?
-* Research **Insecure Deserialization** (part of OWASP
-category A08: Software or Data Integrity Failures).
-If an attacker modifies a serialized object (e.g., in a
-cookie), how can this lead to Remote Code
-Execution (RCE) upon deserialization?
-
----
-
-Lab 8: The Glass House
-* **Fifteen flags against F-Corp**: ten standalone flaws,
-and a five-step chain.
-* **One way in**: an SSH tunnel to the jump host
-```
-ssh -N -L 14173:127.0.0.1:14173 -l <user> 130.208.246.187
-```
-* **Start at the board**, http://127.0.0.1:14173/lab
-It lists every flaw with a short hint.
-* **Flags are the deliverable**: no report — verify at
-the drop point and submit on Canvas.
-* Keep a record of what you did so you can repeat it!
-(Or write a shell script.)
