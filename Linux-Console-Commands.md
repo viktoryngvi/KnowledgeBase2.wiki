@@ -3,14 +3,14 @@
 ## Table of contents
 1. [Must know](#1-Must-know)
 2. [Navigation and direction commands](#2-Navigation-and-direction-commands)
-3. [[Reading and viewing files]](#3-Reading-and-viewing-files)
-4. [[Searching and organizing information]](#4-Searching-and-organizing-information)
-5. [[Text processing and manipulation]](#5-Text-processing-and-manipulation)
-6. [[Command and user information]](#6-Command-and-user-information)
-7. [[Processes and system monitoring]](#7-Processes-and-system monitoring)
-8. [[Privileges and permissions]](#8-Privileges-and-permissions)
-9. [[File management]](#9-File-management)
-10. [[Specialised tools useful for cybersecurity]](#10-Specialised-tools-useful-for-cybersecurity)
+3. [Reading and viewing files](#3-Reading-and-viewing-files)
+4. [Searching and organizing information](#4-Searching-and-organizing-information)
+5. [Text processing and manipulation](#5-Text-processing-and-manipulation)
+6. [Command and user information](#6-Command-and-user-information)
+7. [Processes and system monitoring](#7-Processes-and-system-monitoring)
+8. [Privileges and permissions](#8-Privileges-and-permissions)
+9. [File management](#9-File-management)
+10. [Specialised tools useful for cybersecurity](#10-Specialised-tools-useful-for-cybersecurity)
 
 
 
