@@ -59,7 +59,9 @@ Useful commands for finding suspicious files, searching logs for failed login at
 
 ``` grep -i "error" logfile.txt ```
 Searches for "error", ignoring uppercase/lowercase differences.
+
 ``` find / -name "passwords.txt" 2>/dev/null ```
 Searches the filesystem for a file called passwords.txt, suppressing permission errors.
+
 ``` sort names.txt | uniq ```
 Sorts the lines and removes consecutive duplicates, effectively removing duplicates from the output. 
