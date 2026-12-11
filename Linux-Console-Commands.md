@@ -56,6 +56,7 @@ tail -n 20: Shows the last 20 lines
 | uniq | Removes or identifies consecutive duplicate lines | uniq names.txt |
 
 Useful commands for finding suspicious files, searching logs for failed login attempts and identifying repeated IP addresses or events:
+
 ``` grep -i "error" logfile.txt ```
 Searches for "error", ignoring uppercase/lowercase differences.
 ``` find / -name "passwords.txt" 2>/dev/null ```
