@@ -46,3 +46,19 @@ head -n 5: Shows the first 5 lines
 tail -n 20: Shows the last 20 lines
 
 -f: Continuously displays new lines as they are added
+
+## 4. Searching and organizing information
+| Command | What it does | Example |
+| --- | --- | --- |
+| grep | Searches text for specific word or pattern | grep "failed" logfile.txt |
+| find | Searches for files and directories | find /home -name "*.txt" |
+| sort | Sorts lines alphabetically or numerically | sort names.txt |
+| uniq | Removes or identifies consecutive duplicate lines | uniq names.txt |
+
+Useful commands for finding suspicious files, searching logs for failed login attempts and identifying repeated IP addresses or events:
+``` grep -i "error" logfile.txt ```
+Searches for "error", ignoring uppercase/lowercase differences.
+``` find / -name "passwords.txt" 2>/dev/null ```
+Searches the filesystem for a file called passwords.txt, suppressing permission errors.
+``` sort names.txt | uniq ```
+Sorts the lines and removes consecutive duplicates, effectively removing duplicates from the output. 
