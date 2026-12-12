@@ -82,11 +82,30 @@ Indexed Table with overview of all the terminology that we have noted and common
 | OS-Level virtualization (Containerization) | Shares the host OS kernel, but isolates appplications in "containers" | Has weaker security, all containers on a host talk to the same kernel, a kernel vulnerability exploited inside a container varries a higher risk of breaking out to the host compared to a hypervisor-isolated VM. |
 | Emulation | Simulates the hardware and instruction set of a different system. Guest code translated on the fly to run on the host's native architecture | Allows software designed for one type of hardware to run on entirely different hardware, high performance overhead due to constant translation. |
 | VM Image | Basically a single file (or set of files) that act as virtual hard drives - containing the guest operating system, it's boot files, installed software and configuration settings | Like we used during assignments (.VDI) or (.qcow) | 
+| Disk Snapshop | Captures the state of a VM's virtual disk, changes after the snapshot are stored separately, does not preserve running applications or RAM | Example: You install malware, then revert to a clean disk snapshot, the disk returns to its earlier state, but the VM generally needs to boot again. |
+| Memory Snapshot (Saved State) | Captures the VM's execution state, including RAM contents, CPU registers, execution of running processes, relevant virtual device state | Example: You pause a VM while a program is running, save its state, and later resume execution from that point. **Important** Restore is a rollback, **Not a backup**. |
+| Container | A process on the host's kernel with specific (restricted) "view" of the world. | **Filesystem**: The image, a writable layer, mapped folders from the host.<br>**Network**: virtual network interfaces, IP addresses, ports<br>**Users**User and group id, process in the container might believe it is root.<br>**Control groups (groups)**: resources limits (CPU and memory) |
+| Side-channel attack | An attack that extracts sensitive information by observing indirect effects of computation rather than directly accessing protected data. | Example: Timing, cache behaviour, power consumption. |
+| Image Provenance | Information about where an image came from and how it was built | Helps establish its origin and build history |
+| Image Signature | Cryptographic proof that an image was signed by a particular key or identity and has not changed since signing | Does not prove the image is safe |
+| Version Pinning | Specifying an exact dependency or image version instead of automatically using the latest | Pinning by digest provides stringer immutability than a mutable tag |
+| Vulnerability scanning | Analyzing images and dependencies for known vulnerabilities | Cannot reliably detect every known vulnerability or malicious modification |
+| Software Supply Chain | The components, tools, dependencies, and processes used to develop and distribute software | A compromise anywhere in the chain may affect the final image |
+
 
 
 ### Attacks
 | Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
 | ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+| CPU side-channel attacks | Shared CPU resources, caches, execution units | Hardware / CPU | **Preventive**: Microcode updates, OS mitigations, isolations | Isolation, Defence in depth | **Confidentiality** | Exploit observable CPU behaviour, such as cache timing, to infer sensitive information across security boundaries |
+
+**Comparing Meltdown, Spectre and Downfall**
+| Attack | Vulnerability / Methodology | What makes it different? | Mitigation |
+| ---- | ---- | ---- | ---- |
+| Meltdown (2018) | Transient execution can expose privileged memory through a cache side channel | Bypasses memory privilege boundaries, particularly user/kernel isolation | Kernel Page Table Isolation (KPTI), hardware fixes |
+| Specter (2018) | Manipulates branch prediction to cause speculative access to sensitive data | Tricks a victim into transiently accessing data and leaking it through a side channel | speculation barriers, software hardening, CPU mitigations |
+| Downfall (2023) | Gather data sampling (GDS) exposes stale data from CPU vector operations | exploits intel GATHER instructions to sample data across security boundaries | CPU microcode updates |
+
 
 ### Vulnerability
 | Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
@@ -99,8 +118,11 @@ Indexed Table with overview of all the terminology that we have noted and common
 | Downfall (On the CPU) | A CPU side-channel vulnerability affecting certain intel processors. It can expose sensitive information across security boundaries. | An attacker executing code locally uses specially crafted CPU instruction to infer leftover data from previously executed operations | Confidentiality: High impact. Sensitive information, including cyptographic keys, could be leaked. | Update Intel CPU microcode through firmware or operating system updates. | 
 | LeftoverLocals (On the GPU) | A GPU Information disclosure vulnerability caused by insufficient clearing of local memory between GPU computations | An attacker runs a malicious GPU Kernel that reads leftover data from another application's GPU computations | **Confidentiality**: high potential impact, sensitive data can leak | Update affected GPU driver/firmware, enable vendor-supported memory isolation and restrict GPU sharing between untrusted workloads |
 | Cross-VM memory deduplication (In the hypervisor) | a vulnerability where shared memory pages allow one VM to infer information about another VM's memory layout. | An attacker creates memory pages matching those in a neighbouring VM and measures memory-write timing differences to detect deduplication | **Confidentiality**: Leaks information about memory layout. | Disable memory deduplication across untrusted VMs. |
-
-
+| Compromised Base Image | A container image cotnains malicious software or vulnerable components | An attacker publishes or compromises an image that developers subsequently use | **Confidentiality**, **Integrity** | Trusted sources, image verification, scanning |
+| Dependency Poisoning | Malicious or compromised third-party packages are included in an image | Attackers compromise a package repository or publish malicious dependencies | **Confidentiality**, **Integrity**, (Possibly)**Authenticity** | Dependency pinning, verification, scanning |
+| Image Tampering | An image is modified without authorization | An Attacker modifies image layers or replaces an image in a registry | **Confidentiality**(Possible), **Integrity**, **Availability** (possibly)| Cryptographic signatures, digest pinning |
+| Compromised Build pipeline | An attacker gains control over the image-building process | Malicious instructions or dependencies are introduced during the build | **Confidentiality**, **Integrity**, **Availability**(Possible) |
+| Outdated Components | An image contains software with known vulnerabilities | Attackers exploit vulnerable packages after deployment | C/I/A: depends on vulnerability | Vulnerability scanning, updates, rebuilding |
 
 
 ### Technology
