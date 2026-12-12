@@ -79,6 +79,7 @@ Indexed Table with overview of all the terminology that we have noted and common
 | Paravirtualization | Where the guest OS core (kernel) is intentionally modified to recognize that it is running inside a virtual machine | The VM is aware it is virtualized and communicates directly with the hypervisor |
 | OS-Level virtualization (Containerization) | Shares the host OS kernel, but isolates appplications in "containers" | Has weaker security, all containers on a host talk to the same kernel, a kernel vulnerability exploited inside a container varries a higher risk of breaking out to the host compared to a hypervisor-isolated VM. |
 | Emulation | Simulates the hardware and instruction set of a different system. Guest code translated on the fly to run on the host's native architecture | Allows software designed for one type of hardware to run on entirely different hardware, high performance overhead due to constant translation. |
+| VM Image | Basically a single file (or set of files) that act as virtual hard drives - containing the guest operating system, it's boot files, installed software and configuration settings | Like we used during assignments (.VDI) or (.qcow) | 
 
 
 
@@ -93,6 +94,9 @@ Indexed Table with overview of all the terminology that we have noted and common
 | Hypervisor vulnerabilities | Where one flaw in the shared layer affects every guest: example allowing a malicious guest to read and write arbitrary memory belonging to other VMs and privileged host control Dom0 | Exploiting weaknesses in paravirtualizations' grant copy mechanism which allows shared memory | Affect: full host compromise, C/I impacted can also be A. | Only by updating |
 | Resource Exhaustion | Where one guest consumes all resources that should be shared | A guest can cause a memory leak in the hypervisor, which could lead to a DoS of the entire host | Affects Host and potential DoS, Availability of CIA. |
 | Management Plane | The console already is the host | Attacker compromises the central management console which could lead to them owning the host | Affects C/I/A | software updates |
+| Insecure Images and Templates | represents a supply-chain and "golden image" attack vector where vulnerabilities, hardcoded secrets or intentional backdoors are backed into the pre-configuration blueprints used to spin up new virtual machines | Attackers upload malicious container images or pre-built VM appliances, disguised as popular tools, such as nginx. | Attackers can read private keys, API tokens, database passwords or default vendor accounts. Confiendetiality. | Scan images inside CI/CD pipelines and registries before they can ever be deployed to production. |
+| Downfall (Gather Data Sampling, GDS) | A CPU side-channel vulnerability affecting certain intel processors. It can expose sensitive information across security boundaries. | An attacker executing code locally uses specially crafted CPU instruction to infer leftover data from previously executed operations | Confidentiality: High impact. Sensitive information, including cyptographic keys, could be leaked. | Update Intel CPU microcode through firmware or operating system updates. | 
+
 
 
 
