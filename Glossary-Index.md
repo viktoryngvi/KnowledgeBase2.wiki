@@ -140,8 +140,6 @@ Indexed Table with overview of all the terminology that we have noted and common
 ## CLI
 
 ### Concepts
-
-
 | Term | Definition | Extra Info |
 | --- | --- | --- |
 | Command Line Interface (CLI) | Text-based interface for interacting with operating systems and programs | Alternative to GUI; enables composition, completeness, repeatability, and remote access |
@@ -227,27 +225,138 @@ Indexed Table with overview of all the terminology that we have noted and common
 
 ## OS
 ### Concepts
-| Term | Definition | Extra info | Link |
-| --- | --- | --- | --- |
+| Term | Definition | Extra info |
+| --- | --- | --- |
+| Program | Static instructions on disk waiting to be executed | Compiled or interpreted code; source file or binary |
+| Process | A program in execution loaded into RAM with its own context | Has unique PID, memory space, file descriptors, and state |
+| Kernel | Core of OS; manages hardware and enforces security policies | Runs in privileged Ring 0; mediates all system access |
+| Storybook | Operating system kernel that provides environment for programs | Manages multitasking, memory, I/O, permissions, and audit |
+| Virtual Memory | Abstraction layer mapping virtual addresses to physical memory | Provides process isolation and allows programs larger than RAM |
+| Memory Management | OS manages shared memory between processes while hiding from each other | Each process sees full virtual address space; OS handles mapping |
+| Restricted Mode | User space execution mode; maps virtual memory only | Limited instruction set; cannot directly access hardware |
+| Kernel Mode (Ring 0) | Privileged CPU execution level with full hardware access | Only OS code runs here; has access to all memory and I/O |
+| User Mode (Ring 3) | Restricted CPU execution level for user processes | Cannot directly access hardware; must use system calls |
+| System Call | Request from user process to kernel for privileged operation | Context switches to kernel; OS checks permissions before executing |
+| Context Switching | OS mechanism to pause one process and resume another | Invisible to user; allows CPU sharing via multitasking |
+| I/O (Input/Output) | Hardware operations (disk, network, etc.) that are slow compared to CPU | Millions of times slower than CPU cycle; requires interrupt handling |
+| Interrupt Service Routine (ISR) | Kernel function that handles hardware interrupts | CPU jumps here when device signals completion; resumes original process |
+| File Descriptor | Integer handle representing open file or I/O stream | In Unix/Linux, everything is a file (devices, sockets, pipes) |
+| File System | Logical abstraction mapping filenames to physical storage blocks | Manages directories, paths, permissions, and metadata |
+| Access Control | OS mechanism enforcing who can access what resources | Implements permissions, authentication, and authorization checks |
+| Privilege Escalation | Gaining access with higher privileges (usually root) | Vertical: regular user to root; Horizontal: different user same level |
+| Trusted Computing Base (TCB) | Minimal set of OS components that security depends on | Must be correct; compromised TCB means entire system is compromised |
+| Authentication | Verifying identity through credentials (password, biometric, key) | OS authenticates user before granting access to resources |
+| Authorization | Determining if authenticated user/process can perform action | Checked via access control lists, file permissions, or policies |
+| Identification | Claiming an identity (username, user ID) | First step of authentication process |
+| Verification | Proving claimed identity through evidence (password, key) | Second step; confirms user is who they claim |
+| Hashing | One-way cryptographic function for secure password storage | OS never stores passwords; stores hash of password instead |
+| Discretionary Access Control (DAC) | File owner decides permissions (chmod, chown) | Risk: malware running as user can modify permissions |
+| Mandatory Access Control (MAC) | System policy decides permissions, not owner | Even root cannot bypass; more restrictive than DAC |
+| Least Privilege Principle | Process should only have minimum permissions necessary | Limits blast radius if process is compromised |
+| File Permissions | POSIX model: read (4), write (2), execute (1) for user/group/other | Octal notation (755) or symbolic (rwxr-xr-x) |
+| SUID (Set User ID) | Bit allowing executable to run with owner's permissions | Enables temporary privilege promotion; common security risk |
+| SGID (Set Group ID) | Bit allowing executable to run with group's permissions | Less common than SUID; allows group-level privilege elevation |
+| Sticky Bit | Prevents non-owners from deleting files in shared directories | Used on /tmp; only owner or root can delete |
+| Access Control List (ACL) | Granular permissions per named user/group | Goes beyond basic POSIX permissions; more complex but flexible |
+| System Logging | High-level record of events (logins, crashes, services) | Stored as text files (/var/log) or binary (systemd journal) |
+| Audit Framework | Kernel-level monitoring of system calls and file access | Expensive; generates extensive logs but enables forensics |
+| File Integrity Monitoring (FIM) | Detects unauthorized file modifications via checksums | Protects critical binaries from trojan replacement |
+| Buffer Overflow | Writing beyond allocated buffer boundaries | Can overwrite stack, heap, or other program data; potential RCE |
+| Return Address | Address on stack telling CPU where to jump after function | Overflow target for shellcode injection attacks |
+| Shellcode | Machine code payload executing arbitrary commands | Often injected via buffer overflow; runs with process privileges |
+| Stack | Region of memory storing function parameters, return addresses, locals | Grows downward; vulnerable to overflow attacks |
+| Heap | Region of memory for dynamic allocation (malloc, new) | Vulnerable to heap overflow; metadata corruption |
+| Segmentation Fault | Signal (SIGSEGV) when process accesses invalid memory | Usually kills process; buffer overflow may cause this |
+| Memory Safety | Property ensuring program cannot access invalid memory | Enforced by hardware MMU; violated by buffer overflows |
+| Race Condition | Timing vulnerability between permission check and resource use | TOCTOU (Time-of-Check to Time-of-Use) vulnerability |
+| Symbolic Link | File pointing to another file/directory; can redirect file access | Exploited in race conditions to access unintended files |
+| Command Injection | Executing arbitrary shell commands via unsanitized input | User input expanded as shell commands without escaping |
+| Rootkit | Persistent malware that hides presence from OS tools | Installs before system calls; filters output of ls/ps/netstat |
+| Zero-Day Vulnerability | Previously unknown vulnerability to vendor | No patch available; must rely on defense in depth |
+| Defense in Depth | Layered security controls (firewall, permissions, monitoring) | No single layer is sufficient; compromise of one doesn't expose all |
+| DMA (Direct Memory Access) | Hardware ability to access memory without CPU involvement | Bypasses OS/MMU; allows physical attacks via Thunderbolt/PCIe |
 
 ### Attacks
 | Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
-| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+| --- | --- | --- | --- | --- | --- | --- |
+| Buffer Overflow | Input Validation | Memory/Application | Overwrite memory beyond buffer boundaries | Insufficient bounds checking | Integrity, Confidentiality, Availability | Overflow stack with shellcode; modify return addresses to jump to payload |
+| Heap Overflow | Memory Management | Heap/Application | Overflow dynamic allocation corrupting heap metadata | No bounds enforcement | Integrity, Availability, Confidentiality | Corrupt heap allocator structures; achieve code execution or crash |
+| Stack Smashing | Input Validation | Stack/Memory | Overflow local variables to overwrite return address | Unbounded string operations | Integrity, Availability | Input longer than buffer; return address points to attacker code |
+| Privilege Escalation (Vertical) | Access Control | OS/Application | Gain root/admin from normal user account | Weak privilege separation | Integrity, Confidentiality, Availability | Exploit SUID binary bug, sudo misconfig, kernel vulnerability |
+| Privilege Escalation (Horizontal) | Access Control | OS/Application | Access another user's files/processes at same privilege level | Insufficient access checks | Confidentiality, Integrity | Guess usernames; exploit predictable file locations |
+| Race Condition (TOCTOU) | File Access | OS/Filesystem | Exploit gap between permission check and resource use | Timing window exploitable | Integrity, Confidentiality | Swap symlinks between check and use; modify files mid-operation |
+| Command Injection | Input Validation | Application/Shell | Execute arbitrary shell commands via user input | No input sanitization | Confidentiality, Integrity, Availability | Pass unescaped input to system call; shell metacharacters expand |
+| Format String Attack | Input Validation | Memory/Application | Read/write arbitrary memory via format string specifiers | Unsafe format strings | Confidentiality, Integrity, Availability | Craft format string with %x, %n to leak/write memory |
+| Use-After-Free | Memory Management | Heap/Application | Access memory after it has been freed | No use-after-free detection | Integrity, Availability, Confidentiality | Free pointer; dereference later; corrupt freed memory or ROP |
+| Null Pointer Dereference | Memory Management | Application | Access memory at address zero | No null check | Availability, Confidentiality | Missing null check; dereference pointer on nullptr |
+| Rootkit Installation | Persistence | Kernel/System | Hide malware before system call hooks | Kernel-level access | Integrity, Availability, Confidentiality | Install malware before system call layer; filter tool output |
+| Unauthorized File Modification | File Access | Filesystem | Modify files without authorization | Weak file permissions or authentication | Integrity, Confidentiality | Change file contents; replace binaries with trojans |
+| Credential Theft | Authentication | OS/Application | Steal user credentials for unauthorized access | Weak storage or transmission | Confidentiality | Read password memory; intercept unencrypted credentials |
+| DMA Attack | Physical Access | Hardware | Direct memory access bypass OS controls and MMU | No IOMMU or checks | Confidentiality, Integrity | Thunderbolt/PCIe device reads/writes memory directly |
 
 ### Vulnerability
 | Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
-| ---- | ---- | ---- | ---- | ---- |
+| --- | --- | --- | --- | --- |
+| Unbounded String Operations | strcpy, strcat without length limits | Overflow fixed-size buffer on stack | Integrity, Availability, Confidentiality | Use safe functions: strncpy, strlcpy; bounds checking |
+| Uninitialized Buffer | Memory allocated without clearing contents | Read sensitive data from previous allocation | Confidentiality | Initialize buffer; validate input; use calloc (zeros memory) |
+| Stack Overflow | Fixed stack buffer overflows into return address | Modify return address to point to shellcode | Integrity, Availability, Confidentiality | Input validation; stack canaries; ASLR; DEP/NX bit |
+| Heap Overflow | Dynamic buffer overflows into heap metadata | Corrupt malloc metadata; redirect pointers to attacker data | Integrity, Availability, Confidentiality | Use safe allocation; size checks; heap protections |
+| Use-After-Free | Freed memory pointer still referenced elsewhere | Dereference after free; read corrupted data or corrupt new allocation | Integrity, Availability, Confidentiality | Proper memory management; set pointers to NULL; garbage collection |
+| Weak File Permissions | World-readable/writable files or insufficient ACLs | Read/modify files intended to be private | Confidentiality, Integrity | Principle of least privilege; proper umask; ACLs for complexity |
+| Inadequate Authentication | Weak password requirements or no MFA | Brute-force or guess credentials | Confidentiality, Integrity | Strong password policy; MFA; rate limiting; account lockout |
+| Unencrypted Password Storage | Passwords stored in plaintext | Read credentials directly from storage | Confidentiality | Hash with strong algorithms (bcrypt, Argon2); use salt |
+| Weak Cryptographic Hash | MD5, SHA1 for password storage | Precomputed hash tables (rainbow tables); fast cracking | Confidentiality | Use modern hash: bcrypt, scrypt, Argon2; slow by design |
+| Misconfigured SUID Binaries | SUID bit on binaries with vulnerabilities | Exploit bug in SUID binary to gain root | Integrity, Availability, Confidentiality | Regular auditing; remove unnecessary SUID; minimal privileges |
+| Unsafe Sudo Configuration | NOPASSWD entries or overly permissive rules | Execute privileged commands without password | Integrity, Availability, Confidentiality | Use `visudo`; restrict with specific commands; require password |
+| Missing Access Control Checks | No permission verification for resource access | Access unauthorized files, run privileged functions | Confidentiality, Integrity | Verify permissions for every access; fail securely |
+| Insufficient Logging | Critical events not logged or logs easily deleted | Attack activity hidden; forensics impossible | Availability, Integrity | Log all security events; centralize logs; protect log access |
+| Unpatched Software | Known vulnerabilities not addressed | Exploit publicly disclosed CVE | Varies by CVE | Patch management; timely updates; version tracking |
+| Zero-Day Vulnerability | Previously unknown vulnerability | Exploit before patch available; unknown to vendor | Varies | Defense in depth; principle of least privilege; monitoring |
+| Insecure Inter-Process Communication | Shared memory, pipes without authentication | Read/modify another process's data | Confidentiality, Integrity | Proper IPC authentication; isolated memory; MAC policies |
+| Kernel Vulnerability | Bugs in kernel code (most privileged) | Escape user space; gain kernel/root access | Confidentiality, Integrity, Availability | Kernel updates; least privilege; sandboxing; capabilities |
 
 ### Technology
-| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
-| ---- | ---- | ---- | ---- | ---- |
+| Technology | What is it for | How it works | Security Issues | Mitigate or Not Mitigate |
+| --- | --- | --- | --- | --- |
+| Memory Management Unit (MMU) | Translates virtual to physical addresses; enforces memory protection | Each process has page tables mapping virtual addresses | Timing side-channels; translation lookaside buffer (TLB) attacks | Mitigate: Flush TLB on context switch; use ASLR; monitor timing |
+| Paging | Divides memory into fixed-size pages for flexible allocation | Virtual pages map to physical frames; unused pages on disk | Swapping to disk is slow; side channels via page table behavior | Mitigate: Encrypt swapped memory; monitor page faults |
+| Virtual Memory | Abstraction giving each process full address space | Much larger than physical RAM; unused regions unmapped | ASLR easier to defeat with info disclosure; side channels | Mitigate: Aggressive ASLR; protect kernel; monitor allocations |
+| Access Control Lists (ACL) | Granular permissions for named users/groups | Multiple permission types per resource; inheritance | Complex to manage; audit difficult; performance overhead | Mitigate: Use consistently; automate; monitor changes |
+| File Permissions (POSIX) | Simple permission model: user/group/other, r/w/x | Octal (755) or symbolic (rwxr-xr-x) notation | DAC limitations; privilege escalation via SUID; umask confusion | Mitigate: Principle of least privilege; audit SUID; use ACLs |
+| SUID/SGID Bits | Allow execution with owner/group privileges temporarily | Binary marked with bit; runs as file owner, not executor | Major privilege escalation vector; every SUID is potential bug | Mitigate: Minimize SUID use; audit binaries; check GTFOBins |
+| Sticky Bit | Prevents non-owners from deleting files in shared directories | /tmp allows anyone to create; only owner/root can delete | Still exploitable with race conditions or symlinks | Mitigate: Minimize writable shared space; use proper permissions |
+| Mandatory Access Control (MAC) | System policy enforces permissions; even root can't bypass | SELinux, AppArmor, SMACK policies; finer-grained control | Complexity; can break legitimate use cases; performance | Mitigate: Use in Enforcing mode; monitor violations; tune policies |
+| SELinux | NSA-developed MAC system for Linux | Type enforcement, role-based access control, policy modules | Complex configuration; incompatible with some applications | Mitigate: Use in Enforcing mode; custom policies; auditing |
+| AppArmor | Simpler alternative to SELinux using path-based access | Per-application profiles; allow/deny rules for resource access | Less granular than SELinux; still powerful protection | Mitigate: Enable Enforce mode; use vendor profiles; audit |
+| Capability System | Fine-grained privilege model beyond all-or-nothing | Drop unnecessary capabilities; process doesn't need full root | Still relatively new; not widely adopted in all tools | Mitigate: Use in conjunction with other controls |
+| System Logging (/var/log) | Records security events and system status | Text files in /var/log (Linux) or binary systemd journal | Log tampering; excessive disk usage; unencrypted; insufficient retention | Mitigate: Centralize logs; write-once storage; protect access; encrypt |
+| Systemd Journal | Binary logging system replacing traditional syslog | Structured logging; indexed; persistent across reboots | Binary format requires tools to read; can be large | Mitigate: Configure retention; monitor journal size; centralize |
+| Audit Framework (auditd) | Kernel-level monitoring of system calls and file access | Hooks into kernel; tracks file access, process execution | Expensive (many logs); disk I/O overhead; complexity | Mitigate: Enable selectively; centralize logs; use with FIM |
+| File Integrity Monitoring (FIM) | Detects unauthorized file changes via checksums | Baseline hashes calculated; alerts if mismatch | FIM database itself must be protected; false positives | Mitigate: Use for critical files; protect FIM; automate validation |
+| Firewall | Filters network traffic based on rules | Stateful inspection; allow/deny by source/dest/port/protocol | Misconfigured rules; encrypted traffic opacity; DOS | Mitigate: Default-deny; regular audits; Layer 7 filtering |
+| Intrusion Detection System (IDS) | Monitors traffic for malicious patterns | Network-based (sniffs traffic) or host-based (monitor logs) | Signature-based; can't detect unknown attacks; false positives | Mitigate: Combine with IPS; tune signatures; behavioral analysis |
+| Intrusion Prevention System (IPS) | Actively blocks detected attacks | Network-based; can drop packets or reset connections | Performance impact; false positives can break legitimate traffic | Mitigate: Tune carefully; monitor for false positives |
+| Virtual Machines (VMs) | Isolate guest operating systems on shared hardware | Hypervisor manages CPU, memory, I/O; each VM independent | VM escape possible; hypervisor vulnerabilities; side channels | Mitigate: Hypervisor patches; nested monitoring; network segmentation |
+| Type 1 Hypervisor | Bare-metal hypervisor running directly on hardware | Full control of hardware; more efficient than Type 2 | Smaller attack surface than Type 2 but still privileged | Mitigate: Minimal hypervisor code; patch management; monitoring |
+| Type 2 Hypervisor | Runs as application on host OS | Less efficient but easier deployment; depends on host OS | Larger attack surface; compromised host OS affects all VMs | Mitigate: Secure host; minimal host services; isolation |
+| Containers | Lightweight isolation using OS-level virtualization | Share kernel; isolated filesystem/network/users via cgroups | Shared kernel vulnerability affects all; container escape possible | Mitigate: Minimal images; vulnerability scanning; security policies |
+| ASLR (Address Space Layout Randomization) | Randomizes memory layout to prevent predictable exploitation | Kernel randomizes addresses of stack, heap, libraries | Bypassable with information disclosure; timing side-channels | Mitigate: Aggressive ASLR; protect kernel; combine with other defenses |
+| DEP/NX (Data Execution Prevention) | Marks memory regions as non-executable | Stack/heap marked NX; prevents shellcode execution | Bypassable with ROP; still necessary layer | Mitigate: Combine with ASLR; Control Flow Guard; Shadow Stack |
+| Stack Canaries | Sentinel values on stack to detect overflow | Canary checked before returning; mismatch kills process | Still bypassable if canary value leaked | Mitigate: Randomized canaries; control flow guard; ASLR |
+| Control Flow Guard (CFG) | Validates targets of indirect jumps/calls | Whitelist of valid jump targets; invalid jumps abort | Incomplete; not all control flow protected | Mitigate: Enable everywhere possible; combine with other defenses |
+| Return-Oriented Programming (ROP) | Chaining existing code snippets to execute arbitrary logic | Gadgets bypass NX bit; uses existing code "ROP chains" | Very powerful exploitation technique | Mitigate: Control Flow Guard; Shadow Stack; code signing |
+| Address Sanitizer (ASan) | Compiler-based memory error detection | Runtime checks for heap/stack corruptions and use-after-free | Performance overhead; debugging tool, not production | Mitigate: Use during development; fuzz testing; fuzzing |
+| Encryption | Protects data confidentiality at rest and in transit | Plaintext -> Ciphertext via key; only recipient can decrypt | Key management; side channels; algorithm weaknesses | Mitigate: Use strong algorithms (AES-256, ChaCha20); secure key storage |
+| Hashing | One-way function for integrity and authentication | Input -> Fixed-size hash; collision should be infeasible | Weak hashes (MD5, SHA1); rainbow tables; timing attacks | Mitigate: Use strong hash (SHA-256+); salt for passwords; Argon2 |
+| Public Key Cryptography | Asymmetric encryption using public/private keys | Public key encrypts; private key decrypts; allows authentication | Key exchange; certificate validation; computational cost | Mitigate: Use strong key sizes; secure key storage; certificate pinning |
+| Digital Signatures | Cryptographic proof of authenticity and integrity | Sign with private key; verify with public key | Revocation; key compromise; weak algorithms | Mitigate: Use strong algorithms; certificate chain validation |
 
 ---
 
 ## Cryptography
 ### Concepts
-| Term | Definition | Extra info | Link |
-| --- | --- | --- | --- |
+| Term | Definition | Extra info |
+| --- | --- | --- |
 
 ### Attacks
 | Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
