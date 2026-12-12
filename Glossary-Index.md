@@ -26,6 +26,7 @@ Indexed Table with overview of all the terminology
 | Attack surface | The digital/physical/human surfaces attackers can use to perform an attack |  | [[Core concepts and defense]] |
 | Malware Worm | Malware that spreads itself to other computers, often by networks by spreading viruses to their hosts. | CIA Triad, ticks all boxes (Confidentiality, Integrity, Availability) | |
 | Creeper (ARPANET worm) | Considered first worm malware, used PDP-10 system on the TENEX OS, moved through ARPANEt network and spread through connected devices | | | 
+| Trojan | A type of malware virus where the attacker tricks you into installing or running a program that disguises itself as a legitimate, useful or harmless program. Unlike the worm, the trojan does not self replicate, instead hope you open or download them first. | Never trust randomly downloaded software of the internet, anti-virus scanners can act as detection, mitigation include caution and red-flags like firewall being down or anti-virus being down. | |
 
 --- 
 
