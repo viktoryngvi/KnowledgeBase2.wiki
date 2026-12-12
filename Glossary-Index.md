@@ -140,20 +140,88 @@ Indexed Table with overview of all the terminology that we have noted and common
 ## CLI
 
 ### Concepts
-| Term | Definition | Extra info | Link |
-| --- | --- | --- | --- |
+
+
+| Term | Definition | Extra Info |
+| --- | --- | --- |
+| Command Line Interface (CLI) | Text-based interface for interacting with operating systems and programs | Alternative to GUI; enables composition, completeness, repeatability, and remote access |
+| Composition | Ability to chain multiple commands together using pipes and operators | Enables powerful workflows through small, modular tools |
+| Repeatability | Commands and scripts can be executed consistently multiple times | Critical for automation, remote operations, and consistent system management |
+| Remote Access | SSH enables command-line access to systems over the network | Allows administration of network servers without physical access; encrypted communication |
+| System Calls | Requests from user processes to the operating system kernel | Gateway between user space and kernel; OS checks permissions for each operation |
+| Virtual Memory | Abstraction layer mapping virtual addresses to physical memory locations | Each process believes it has access to full memory; OS handles actual mapping |
+| Privilege Levels (Rings) | CPU privilege hierarchy for execution modes | Ring 0: Kernel mode (full access); Ring 3: User mode (restricted) |
+| File Descriptors | Integer references to open files and I/O streams in Unix/Linux | Hardware, sockets, and data accessed via file descriptors |
+| Context Switching | OS mechanism for switching CPU execution between processes | Allows multitasking; CPU pauses current process and resumes another |
+| Buffer Overflow | Writing data beyond allocated buffer boundaries | Can overwrite stack, heap, or other program memory; potential code execution vulnerability |
+| Race Condition | Timing vulnerability between permission check and resource use | Gap between checking file permissions and accessing it; exploitable window |
+| Privilege Escalation | Gaining access with higher privileges (usually root/administrator) | Vertical escalation: reaching root from normal account |
+| Rootkit | Persistent malware that hides its presence on a system | Installs before system calls; filters output to hide from tools like `ls` or `ps` |
+| SUID (Set User ID) | Bit allowing execution of files with owner's permissions | Enables temporary privilege promotion; security risk if binary contains vulnerabilities |
+| OPSEC | Operational Security; protecting information through compartmentalization | Prevents aggregation of data points that reveal identity/location |
+| DNS Cache Poisoning | Injecting false DNS records into cache or responses | Redirects traffic to attacker-controlled servers; unencrypted and unauthenticated |
+| BGP Hijacking | Manipulating Border Gateway Protocol to divert traffic | Used for Man-in-the-Middle attacks; affects internet routing |
+
 
 ### Attacks
 | Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
-| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+| --- | --- | --- | --- | --- | --- | --- |
+| Buffer Overflow | Input Validation | Application/Memory | Overwrite memory beyond buffer boundaries | No input bounds checking | Integrity, Confidentiality, Availability | Overflow stack with shellcode; modify return addresses to execute arbitrary code |
+| Race Condition | File Access | OS/Filesystem | Exploit gap between permission check and use | TOCTOU (Time-of-Check to Time-of-Use) | Integrity, Confidentiality | Swap files between check and use phases; symlink exploitation |
+| Privilege Escalation (Vertical) | Access Control | OS/Application | Gain root/admin from normal user | Weak privilege separation | Integrity, Confidentiality, Availability | Exploit SUID binaries, sudo misconfigurations, kernel vulnerabilities |
+| Command Injection | Input Validation | Application | Execute arbitrary shell commands via user input | No input sanitization | Confidentiality, Integrity, Availability \| Pass unsanitized input to system commands; use shell metacharacters \|
+| DNS Poisoning | DNS Resolution | Network/Application | Inject false DNS records into cache | Unencrypted/unauthenticated DNS | Integrity, Confidentiality | Send spoofed DNS responses; redirect to malicious servers |
+| ARP Poisoning | Layer 2 Routing | Link Layer | Send spoofed ARP replies to redirect traffic | No ARP authentication | Confidentiality, Integrity | Send unsolicited ARP replies claiming to be router/victim; MITM traffic |
+| Rootkit Installation | Persistence | Kernel/System | Hide malware presence and maintain access | Kernel access; before system calls | Confidentiality, Integrity, Availability | Install before system call hooks; filter output from ls/ps |
+| BGP Hijacking | Routing | Network Layer | Divert traffic through attacker-controlled AS | No BGP authentication in older systems | Integrity, Availability | Announce false IP ranges; intercept traffic between networks |
+| Deauthentication Attack | Wireless Network | Link Layer | Disconnect clients from real access points | No frame authentication | Availability, Confidentiality | Send spoofed deauth frames; force handshake capture for cracking |
+| BadUSB Attack | Physical Input | Hardware/Device | Execute scripts via spoofed USB device | Implicit OS trust in keyboards | Integrity, Confidentiality, Availability | USB device masquerades as keyboard; instant script execution |
+| DMA Attack | Physical Access | Hardware | Direct memory access bypass OS controls | Bypasses kernel/permissions | Confidentiality, Integrity | Use Thunderbolt/PCIe DMA to read/write memory directly |
+
+
 
 ### Vulnerability
 | Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
-| ---- | ---- | ---- | ---- | ---- |
+| --- | --- | --- | --- | --- |
+| Uninitialized Buffer | Memory allocated without clearing previous data | Read sensitive data from uninitialized buffer | Confidentiality | Initialize buffers; validate input bounds |
+| Stack Overflow | Fixed-size buffer on stack overflows into adjacent memory | Overwrite return addresses; redirect execution to shellcode | Integrity, Availability, Confidentiality | Input validation; stack canaries; ASLR; DEP/NX |
+| Heap Overflow | Fixed-size buffer on heap overflows into adjacent memory | Corrupt heap metadata; achieve code execution | Integrity, Availability, Confidentiality | Bounds checking; memory sanitizers |
+| Use-After-Free | Accessing memory that has been freed | Corrupt freed memory or redirect to attacker-controlled data | Integrity, Confidentiality | Proper memory management; garbage collection |
+| Weak File Permissions | Files world-readable/writable or insufficient access control | Read/modify sensitive files; privilege escalation | Confidentiality, Integrity | Principle of least privilege; proper umask; ACLs |
+| Misconfigured SUID Binaries | SUID binaries with security vulnerabilities | Exploit bug in SUID binary to gain root access | Integrity, Availability, Confidentiality | Regular auditing; remove unnecessary SUID; use minimal privilege |
+| Sudo Misconfigurations | Overly permissive sudo rules (e.g., NOPASSWD) | Execute privileged commands; escalate to root | Integrity, Availability, Confidentiality | Use `visudo`; restrict NOPASSWD; check GTFOBins |
+| Unpatched Software | Known vulnerabilities not addressed | Exploit publicly disclosed CVEs | Varies by CVE | Patch management; timely updates |
+| Zero-Day Vulnerability | Previously unknown vulnerability to vendor | Exploit before patch available | Confidentiality, Integrity, Availability | Defence in depth; principle of least privilege; monitoring |
+| Weak Password Storage | Passwords stored in plaintext or weak hash | Crack via dictionary/brute-force; gain unauthorized access | Confidentiality | Hash with strong algorithms; salt; use authenticated hash functions |
+| Insecure Direct Object Reference | Insufficient access control on resources | Access unauthorized files/data by guessing IDs | Confidentiality, Integrity | Proper authorization checks; use opaque identifiers |
+| Information Disclosure | Overly verbose error messages or exposed metadata | Gather reconnaissance data about system/application | Confidentiality | Sanitize error messages; remove metadata; disable directory listing |
+| Insecure Deserialization | Untrusted data deserialized without validation | Remote code execution via crafted objects | Integrity, Confidentiality, Availability | Validate input; use safe deserialization; allowlisting |
+| Improper Input Validation | User input not properly sanitized | Command injection, SQL injection, XSS attacks | Confidentiality, Integrity, Availability | Input validation; output encoding; parameterized queries |
+| Broken Authentication | Weak credential management or session handling | Unauthorized access; session hijacking; credential theft | Confidentiality, Integrity | Strong passwords; MFA; secure session management; SSL/TLS |
+
 
 ### Technology
-| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
-| ---- | ---- | ---- | ---- | ---- |
+| Technology | What is it for | How it works | Security Issues | Mitigate or Not Mitigate |
+| --- | --- | --- | --- | --- |
+| SSH (Secure Shell) | Remote command execution and administration | Encrypted tunnel using public key cryptography; client authenticates with private key | Key compromise; weak passphrases; side channels | Mitigate: Use strong key sizes (4096+ RSA or Ed25519); disable password auth; use agents |
+| DNS (Domain Name System) | Resolves domain names to IP addresses | Clients query DNS servers which recursively resolve names | Unencrypted; unauthenticated; cache poisoning; DNS rebinding | Mitigate: Use DNSSEC; encrypt with DoH/DoT; monitor for suspicious queries |
+| TLS/SSL | Encrypts communication between client and server | Public key cryptography for key exchange; symmetric encryption for data | Implementation bugs; weak ciphers; certificate issues; side channels | Mitigate: Use TLS 1.3+; strong ciphers; certificate pinning; regular audits |
+| File Permissions (POSIX) | Access control for files and directories | User/Group/Other with Read/Write/Execute bits; octal notation (755) | DAC limitations; privilege escalation via SUID; umask confusion | Mitigate: Principle of least privilege; audit SUID binaries; use ACLs for complex needs |
+| Access Control Lists (ACL) | Granular permission assignment to named users/groups | Multiple permission types per resource; inheritance from parent | Complex; difficult to audit; performance overhead | Mitigate: Use consistently; audit regularly; automate permission management |
+| Sudo | Privilege elevation for specific commands | User authenticates; OS checks sudoers file; command runs as target user | Misconfigurations; privilege escalation; NOPASSWD abuse | Mitigate: Use `visudo`; restrict privileges; check GTFOBins for dangerous commands |
+| System Logging (/var/log) | Records system events and security-relevant actions | Log files stored as text (Linux) or binary (Windows/systemd journal) | Log tampering; excessive disk usage; insufficient retention; unencrypted | Mitigate: Centralize logs; use write-once storage; protect log access; monitor for deletions |
+| Audit Framework | Kernel-level monitoring of system calls and file access | Hooks into kernel; tracks file reads/writes/modifications; extensive logging | Performance overhead; disk space; complexity | Mitigate: Enable selectively; centralize logs; use with FIM (File Integrity Monitoring) |
+| File Integrity Monitoring (FIM) | Detects unauthorized file changes | Calculates checksums of critical files; alerts on hash mismatches | Performance; false positives; must protect FIM database itself | Mitigate: Use for critical binaries; store hashes securely; monitor FIM logs |
+| ARP (Address Resolution Protocol) | Maps IP addresses to MAC addresses on local network | Broadcasts ARP requests; devices respond with MAC; cached locally | No authentication; spoofing; poisoning for MITM attacks | Mitigate: Static ARP entries; Dynamic ARP Inspection; 802.1X authentication |
+| Virtual Machines (VMs) | Isolate operating systems and applications on shared hardware | Hypervisor manages CPU, memory, I/O; each VM sees virtual hardware | VM escape; hypervisor vulnerabilities; side channels; resource exhaustion | Mitigate: Keep hypervisor patched; nested monitoring; network segmentation; least privilege |
+| Containers | Lightweight isolation using OS-level virtualization | Share kernel; isolated filesystem/network/users via cgroups/namespaces | Container escape; shared kernel vulnerabilities; insecure images | Mitigate: Minimal base images; vulnerability scanning; security policies; readonly filesystems |
+| ASLR (Address Space Layout Randomization) | Randomizes memory layout to prevent predictable exploitation | Kernel randomizes addresses of stack, heap, libraries, kernel | Bypass via information disclosure; side channels | Mitigate: Combine with other defenses; randomize all regions; protect kernel |
+| DEP/NX (Data Execution Prevention) | Marks memory regions as non-executable | CPU enforces execute bit; stack/heap cannot contain executable code | Return-oriented programming (ROP); code reuse attacks | Mitigate: Combine with ASLR; Control Flow Guard; Shadow Stack |
+| Firewalls | Filters network traffic based on rules | Stateful inspection of packets; allows/denies based on source/dest/port/protocol | Rule misconfigurations; encrypted traffic opacity; denial of service | Mitigate: Default-deny policies; regular rule audits; Layer 7 filtering; IPS/IDS integration |
+| VPN (Virtual Private Network) | Encrypts traffic through untrusted networks | Tunnel; encrypts all data to VPN provider; masks IP address | VPN provider compromise; DNS leaks; timing attacks; logging | Mitigate: Trust provider; check for DNS leaks; use OPSEC practices; check logging policies |
+| Tor (The Onion Router) | Anonymizes traffic through multiple relays \| Layers of encryption; each relay only knows previous/next hop | End-to-end correlation; relay compromise; side channels | Mitigate: Use with caution on OPSEC; don't maximize window; disable plugins; use Tails |
+| Public Key Infrastructure (PKI) | Manages digital certificates and trust chains | CAs issue certificates; browsers verify certificate chains; enables HTTPS | Weak CAs; certificate misuse; key compromise | Mitigate: Use strong algorithms; certificate pinning; OCSP stapling; short lifetimes |
+| Root Causes Analysis (RCA) | Identifying fundamental causes of security incidents | Structured investigation; traces attack path; identifies systemic issues | Incomplete investigation; blame vs. fix mentality | Mitigate: Focus on systemic improvements; blameless culture; automate controls |
 
 ---
 
