@@ -24,21 +24,40 @@ Indexed Table with overview of all the terminology that we have noted and common
 ### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+| Cybersecurity | Protecting Systems, networks, and information against unauthorized access, modification and disruption | Focuses on **confidentiality**, **integrity** and **availability** | [[Core concepts and defense]] |
 | Attack surface | The digital/physical/human surfaces attackers can use to perform an attack |  | [[Core concepts and defense]] |
+| Vulnerability | A weakness that could be exploited by a threat. | Examples: outdated software, weak passwords, buffer overflows. | [[Core concepts and defense]] |
 | Malware Worm | Malware that spreads itself to other computers, often by networks by spreading viruses to their hosts. | CIA Triad, ticks all boxes (Confidentiality, Integrity, Availability) | |
-| Creeper (ARPANET worm) | Considered first worm malware, used PDP-10 system on the TENEX OS, moved through ARPANEt network and spread through connected devices | | | 
 | Trojan | A type of malware virus where the attacker tricks you into installing or running a program that disguises itself as a legitimate, useful or harmless program. Unlike the worm, the trojan does not self replicate, instead hope you open or download them first. | Never trust randomly downloaded software of the internet, anti-virus scanners can act as detection, mitigation include caution and red-flags like firewall being down or anti-virus being down. | |
 | Ransomware | Attackers get in through phishing emails, stolen remote-access credentials, unpatched software to gain access to your data and encrypt your information. After encrypting your information, they will black-mail their target into giving payment in order to de-crypt your data back. | Follow the 3-2-1 backup rule (3 copies of data, 2 different media types, 1 storied offline) so the malware can't alter or encrypt your data. Never pay the attacker as there is no guarantee you will get access to your data afterwards. | |
 | Persistence | Not a standalone category of malware like Trojan, but a core technique or behaviour that malware uses to survive reboot, logouts or basic cleanup attempts. | If malware only runs in a device's RAM, restarting a computer wipes it clean, attackers want the program to persist, so they abuse startup folders, cron jobs and other methods to ensure that if you restart your device the program will re-run and continue being active. | |
 | Command and Control (C2) | Once a malware gets onto a machine and establishes persistence, it needs another way to talk back to the attacker to receive orders, download extra tools, send out stolen data.. C2 is a hidden "phone line" betwen the compromised computer and the attacker's server. | How it works: instead of the attacker constantly connecting into your computer (which firewalls usually block) the infected machine quietly reaches out to the attacker's server at regular intervals asking "do you have any new instructions for me?" **Defense** Firewalls and DNS blockers automatically cut off connections to known malicious IP addresses or newly registered suspicious domains. | |
 | Cyber Defence | Acting in anticipation to oppose an attack through cyber and cognitive domains. | Three points to keep in mind **Anticipation**: identify vulnerabilities and monitor threat intelligence, **Cyber Domains**: Secure Technical infrastructure using threat-hunting, **Cognitive Domain**: Protect human decision-making from social engineering.| |
 | **CIA TRIAD** | **Confidentialy**: Prevent unauthorized discoluse, **Integrity**: Prevent unauthorized modification or forgery. **Availability**: Keeping systems and data usable when needed. | Most attacks actually violate at least one of these, and the CIA is a simplified model, does not include authenticity, non-repudiation, accountability and privacy, STRIDE for example is more advanced. | |
-| **CVE** Common Vulnerabilities and Exposures | A registry of publicly known vulnerabilities. | A high CVE score alone does not mean that you are impacted, this depends on what the vulnerability is and if you are actively using that system or version. | [L1](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lecture-1%3A--Introduction-to-Cyber-Security) | 
+| **CVE** Common Vulnerabilities and Exposures | A registry of publicly known vulnerabilities. | A high CVE score alone does not mean that you are impacted, this depends on what the vulnerability is and if you are actively using that system or version. | [L1](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lecture-1%3A--Introduction-to-Cyber-Security) |
+| *CVSS* | Common vulnerability scoring system | Measures severity, typically 0-10. Severity is not the same as organizational risk. | [[Core concepts and defense]] | 
 
 ### Attacks
-| Attack name | Goal | vector/surface | What was interacted with | CIA property | detection | prevention |
-| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Attack | Surface | Layer | Function | Principle | Breaks |
+| ----   | ----    | ----  | ----     | ----      | ----   |
+| Morris Worm (1988) | UNIX network Services, weak passwords | Network, Host | **Prevent**: patching, access restrictions.<br>**Detect**: Monitoring | Least privilege (assumed network users were trustworthy), Defense in depth (allowed fingerd to use gets() for buffer overflow), **Cost**: Fixing the bugs (disabling sendmail) and replacing gets() was low cost, but fixing broader design required authentication on the internet HIGH COST. | **Confidentiality**: [Possible]<br> **Integrity**: [Yes]<br> **Availabiltiy**: [Yes, Major] |
+| Melissa Worm (1999) | Email attachments, Word macros | Application, Human | **Prevent**: macro restrictions.<br>**Detect**: antivirus | Fail-safe defaults (Word automatically executed embedded VBA macros without warning) **Cost**: Microsoft had to redesign office's macro security high cost. | **Confidentiality**: [No]<br> **Integrity**: [Yes]<br> **Availabiltiy**: [Yes] |
+| Mirai Botnet (201& | Exposed IoT services, default credentials | Network, Host | **Prevent**: Changing credentials.<br>**Detect**: traffic monitoring | Least privilege, Fail-safe defaults **Cost**: needed unique per-device passwords, stronger ecnryption (SSH) and extra memory/CPU to support (Massive at scale) | **Confidentiality**: [Possible]<br> **Integrity**: [Yes]<br> **Availabiltiy**: [Yes, Major] |
 
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+| | | | | |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate/not |
+| ---- | ---- | ---- | ---- | ---- |
+| | | | | |
+
+### Defence in depth and design principles
+| Scenario | Layer | Control's function | Principle |
+| ---- | ---- | ---- | ---- |
+| | | | |
 --- 
 
 ## Virtualization 
