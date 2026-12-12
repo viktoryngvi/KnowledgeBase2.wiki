@@ -50,9 +50,12 @@ Indexed Table with overview of all the terminology that we have noted and common
 
 
 ### Vulnerability
-| Vulnerability | What is it | How is it exploited | Affect | Fix |
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
 | ---- | ---- | ---- | ---- | ---- |
-| | | | | |
+| Weak passwords | Easily guessed credentials (winter2026) | Dictionary or brute-force attacks | Unauthorized access, C/I/A potentially impacted | Require strong passwords, MFA, rate limiting - slowing down attackers |
+| Default credentials | Manufacturer-provided passwords unchanged (admin/admin) | Attackers trying known default credentials | device compromise; C/I/A | Unique credentials, disable unused accounts |
+| Unpatched software | Software contains known security vulnerabilities | Attackers exploit publicly known weaknesses (OSINT) | depends on vulnerability, C/I/A potential | Apply security patches but be careful to read patch notes |
+| Excessive permissions | Users or processes have unnecessary privileges | Compromised accounts abuse their permissions | Unauthorized access or modification, C/I/A | Least privilege, permission audits |
 
 ### Technology
 | Technology | What is it for | How it works | Security issues | Mitigate/not |
