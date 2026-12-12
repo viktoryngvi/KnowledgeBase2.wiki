@@ -58,19 +58,28 @@ Indexed Table with overview of all the terminology that we have noted and common
 | Excessive permissions | Users or processes have unnecessary privileges | Compromised accounts abuse their permissions | Unauthorized access or modification, C/I/A | Least privilege, permission audits |
 
 ### Technology
-| Technology | What is it for | How it works | Security issues | Mitigate/not |
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
 | ---- | ---- | ---- | ---- | ---- |
-| | | | | |
+| Antivirus | Detects and blocks malware | Signatures and behavioural analysis | Unknown malware, false negatives | Mitigates: Unauthorised network conenctions<br>Does not mitigate: All attacks through allowed traffic |
 
-### Defence in depth and design principles
-| Scenario | Layer | Control's function | Principle |
-| ---- | ---- | ---- | ---- |
-| | | | |
 --- 
 
 ## Virtualization 
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
+
 
 ---
 
