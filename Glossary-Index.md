@@ -67,6 +67,8 @@ Indexed Table with overview of all the terminology that we have noted and common
 ## Virtualization 
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+| Virtualization | Series of technologies that allow diving physical computing resources into a series of virtual machines, operating systems, processes or containers | Think of VMs like VirtualBox, UTM | |
+
 
 ### Attacks
 | Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
@@ -78,7 +80,7 @@ Indexed Table with overview of all the terminology that we have noted and common
 
 ### Technology
 | Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
-| ---- | ---- | ---- | ---- | ---- |
+| Hypervisor | Run multiple isolated VMs on one physical machine | Allocates virtual CPU, memory, storage and devices to each VM | VM escape, hypervisor vulnerabilities, shared-resource attacks, insecure snapshots | Mitigates: isolation between VMs<br>No mitigate: Malware inside VMs, all side-channel attacks or compromised hypervisors |
 
 
 ---
