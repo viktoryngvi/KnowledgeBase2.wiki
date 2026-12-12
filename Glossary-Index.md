@@ -1,4 +1,4 @@
-Indexed Table with overview of all the terminology that we have noted and common attacks and their explanations, Vulnerabilities and technologies split by chapters.
+VIndexed Table with overview of all the terminology that we have noted and common attacks and their explanations, Vulnerabilities and technologies split by chapters.
 
 ## Table of Contents
 | Chapter |
@@ -357,6 +357,17 @@ Indexed Table with overview of all the terminology that we have noted and common
 ### Concepts
 | Term | Definition | Extra info |
 | --- | --- | --- |
+| Cryptography | Math and algorithm to keep information secure so only intended parties can read or verify it | Scrambles readable data into ciphertext and turns it back when authorized. |
+| Cryptographic Primitives | Like individual building blocks, used to create larger security system | Each primitive performs one very specific reliable security job, they are combined to build complete systems such as HTTPS. |
+| Cryptographic Hashing | Type of primitive, turns data of any size into a fixed size one-way fingerprint to detect tampering | Example: SHA-256, SHA-3 |
+| Symmetric Encryption | Scrambles and unscrambles data quickly using a single shared secret key | Example: AES, ChaCHa20 |
+| Asymmetric Encryption | Uses a public key to lock data and a separate private key to unlock it | RSA, Eliptic Curve Cryptography |
+| Public-key cryptography | Uses a pair of mathematically linked keys, **public key** that anyone can see and a **private** key kept strictly secret to secure data without needing to share a password beforehand. | Private key can be used to stamp a signature on a file or message, so anyone with the public key can verify that you created it and it wasn't altered in transit |
+| Digital signatures | Proves a message or file came from a specific sender and was not altered | ECDSA, EdDSA, RSA signatures |
+| Message Authentication Codes (MAC) | Uses a secret key and hash to verify both data integrity and authenticity | HMAC, CMAC |
+| Authenticated encryption (AEAD) | Modern cryptographic mode that combines confidentiality (scrambling data) and integrity/authenticity (detecting tampering) int a single, indivisible operation | Takes four inputs: a secret key, unique nonce (Number only used once), the plaintext and option Associated Data, and outputs two things: ciphertext and authentication tag. |
+| Key exchange / Key agreement | When two parties establish a shared secret key over an insecure public network, like the internet without transmitting the secret key itself | Color example from the lectures. |
+| Hybrid encryption | A design pattern that combines the convenience of public-key (asymmetric) cryptography with the high speed of symmetric encryption | Nearly every modern secure communications systems from HTTPS to encrypted email and cloud storage |
 
 ### Attacks
 | Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
