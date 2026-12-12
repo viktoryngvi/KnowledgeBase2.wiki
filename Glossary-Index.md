@@ -64,7 +64,9 @@ Indexed Table with overview of all the terminology that we have noted and common
 
 --- 
 
-## Virtualization 
+## Virtualization
+
+### Concepts 
 | Term | Definition | Extra info |
 | --- | --- | --- |
 | Virtualization | Technology that allows multiple virtual environments to to run on one physical machine | Uses a hypervisor to create an manage Virtual Machines (VMs) |
@@ -82,7 +84,6 @@ Indexed Table with overview of all the terminology that we have noted and common
 | VM Image | Basically a single file (or set of files) that act as virtual hard drives - containing the guest operating system, it's boot files, installed software and configuration settings | Like we used during assignments (.VDI) or (.qcow) | 
 
 
-
 ### Attacks
 | Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
 | ----   | ----    | ----  | ----     | ----      | ----   | ---- |
@@ -95,7 +96,9 @@ Indexed Table with overview of all the terminology that we have noted and common
 | Resource Exhaustion | Where one guest consumes all resources that should be shared | A guest can cause a memory leak in the hypervisor, which could lead to a DoS of the entire host | Affects Host and potential DoS, Availability of CIA. |
 | Management Plane | The console already is the host | Attacker compromises the central management console which could lead to them owning the host | Affects C/I/A | software updates |
 | Insecure Images and Templates | represents a supply-chain and "golden image" attack vector where vulnerabilities, hardcoded secrets or intentional backdoors are backed into the pre-configuration blueprints used to spin up new virtual machines | Attackers upload malicious container images or pre-built VM appliances, disguised as popular tools, such as nginx. | Attackers can read private keys, API tokens, database passwords or default vendor accounts. Confiendetiality. | Scan images inside CI/CD pipelines and registries before they can ever be deployed to production. |
-| Downfall (Gather Data Sampling, GDS) | A CPU side-channel vulnerability affecting certain intel processors. It can expose sensitive information across security boundaries. | An attacker executing code locally uses specially crafted CPU instruction to infer leftover data from previously executed operations | Confidentiality: High impact. Sensitive information, including cyptographic keys, could be leaked. | Update Intel CPU microcode through firmware or operating system updates. | 
+| Downfall (On the CPU) | A CPU side-channel vulnerability affecting certain intel processors. It can expose sensitive information across security boundaries. | An attacker executing code locally uses specially crafted CPU instruction to infer leftover data from previously executed operations | Confidentiality: High impact. Sensitive information, including cyptographic keys, could be leaked. | Update Intel CPU microcode through firmware or operating system updates. | 
+| LeftoverLocals (On the GPU) | A GPU Information disclosure vulnerability caused by insufficient clearing of local memory between GPU computations | An attacker runs a malicious GPU Kernel that reads leftover data from another application's GPU computations | **Confidentiality**: high potential impact, sensitive data can leak | Update affected GPU driver/firmware, enable vendor-supported memory isolation and restrict GPU sharing between untrusted workloads |
+| Cross-VM memory deduplication (In the hypervisor) | a vulnerability where shared memory pages allow one VM to infer information about another VM's memory layout. | An attacker creates memory pages matching those in a neighbouring VM and measures memory-write timing differences to detect deduplication | **Confidentiality**: Leaks information about memory layout. | Disable memory deduplication across untrusted VMs. |
 
 
 
