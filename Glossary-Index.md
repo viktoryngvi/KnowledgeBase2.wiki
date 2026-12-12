@@ -1,4 +1,4 @@
-Indexed Table with overview of all the terminology that we have noted and common attacks and their explanations.
+Indexed Table with overview of all the terminology that we have noted and common attacks and their explanations, Vulnerabilities and technologies split by chapters.
 
 ## Table of Contents
 | Chapter |
