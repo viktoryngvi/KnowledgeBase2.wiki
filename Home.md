@@ -85,6 +85,9 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 ---
 
 ## Tools-&-Commands
+| Tools and Commands |
+| [[Tools and Commands]] |
+
 | **Linux** | **Windows** | **MacOs** |
 | ---- | ---- | ---- |
 | [Linux](Linux-Console-Commands) | [Windows](Windows-Console-Commands) | MacOs |
