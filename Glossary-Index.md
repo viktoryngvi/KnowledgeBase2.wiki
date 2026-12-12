@@ -1,4 +1,4 @@
-Indexed Table with overview of all the terminology
+Indexed Table with overview of all the terminology that we have noted and common attacks and their explanations.
 
 ## Table of Contents
 | Chapter |
@@ -21,6 +21,7 @@ Indexed Table with overview of all the terminology
 ---
 
 ## Introduction
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
 | Attack surface | The digital/physical/human surfaces attackers can use to perform an attack |  | [[Core concepts and defense]] |
@@ -33,6 +34,10 @@ Indexed Table with overview of all the terminology
 | Cyber Defence | Acting in anticipation to oppose an attack through cyber and cognitive domains. | Three points to keep in mind **Anticipation**: identify vulnerabilities and monitor threat intelligence, **Cyber Domains**: Secure Technical infrastructure using threat-hunting, **Cognitive Domain**: Protect human decision-making from social engineering.| |
 | **CIA TRIAD** | **Confidentialy**: Prevent unauthorized discoluse, **Integrity**: Prevent unauthorized modification or forgery. **Availability**: Keeping systems and data usable when needed. | Most attacks actually violate at least one of these, and the CIA is a simplified model, does not include authenticity, non-repudiation, accountability and privacy, STRIDE for example is more advanced. | |
 | **CVE** Common Vulnerabilities and Exposures | A registry of publicly known vulnerabilities. | A high CVE score alone does not mean that you are impacted, this depends on what the vulnerability is and if you are actively using that system or version. | [L1](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lecture-1%3A--Introduction-to-Cyber-Security) | 
+
+### Attacks
+| Attack name | Goal | vector/surface | What was interacted with | CIA property | detection | prevention |
+| ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 
 --- 
 
