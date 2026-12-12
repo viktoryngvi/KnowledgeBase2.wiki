@@ -154,7 +154,9 @@ Sends the default termination signal (SIGTERM) to process 1234
 
 Displays latest kernel messages
 
-Can be used to investigate suspicious processes, monitoring system activity, and troubleshooting possible security incidents 
+Can be used to investigate suspicious processes, monitoring system activity, 
+
+and troubleshooting possible security incidents 
 
 ## 8. Privileges and permissions
 
@@ -176,7 +178,11 @@ Linux permissions determine who can read, write or execute files
 
 Can be used to manage evidence, organising investigation files and examine file timestamps 
 
-IMPORTANT: Be careful when using rm, and recursive delete (rm -r). AKA it deletes a directory and everything inside it, including files and subdirectories. Accidentally specifying the wrong directory can cause serious data loss, generally cannot easily be restored
+IMPORTANT: Be careful when using rm, and recursive delete (rm -r). AKA it deletes a directory and 
+
+everything inside it, including files and subdirectories. Accidentally specifying the wrong directory 
+
+can cause serious data loss, generally cannot easily be restored
 
 
 ## 10. Specialised tools useful for cybersecurity
@@ -206,6 +212,10 @@ strings
 
 ``` strings suspicious.exe ```
 
-Extracts readable text from an executable. This can reveal URLs, filenames, error messages, or other clues about potentially malicious software
+Extracts readable text from an executable. This can reveal URLs, filenames, error messages, 
 
-In terms of cybersecurity, these commands can do malware analysis, examine suspicious files and analysing API responses. 
+or other clues about potentially malicious software
+
+In terms of cybersecurity, these commands can do malware analysis, examine suspicious files and 
+
+analysing API responses. 
