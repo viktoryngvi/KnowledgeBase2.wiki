@@ -78,6 +78,8 @@ Indexed Table with overview of all the terminology that we have noted and common
 | hardware-Assisted virtualization | Built in processor features (Intel VT-x and AMD-V) to let a hypervisor run virtual machines directly on the CPU without slow software based translation | **Good performance** Nearly all modern Type 1 and Type 2 hypervisors require hardware-assisted virtualization to be enabled in the computer's BIOS/UEFI to function. |
 | Paravirtualization | Where the guest OS core (kernel) is intentionally modified to recognize that it is running inside a virtual machine | The VM is aware it is virtualized and communicates directly with the hypervisor |
 | OS-Level virtualization (Containerization) | Shares the host OS kernel, but isolates appplications in "containers" | Has weaker security, all containers on a host talk to the same kernel, a kernel vulnerability exploited inside a container varries a higher risk of breaking out to the host compared to a hypervisor-isolated VM. |
+| Emulation | Simulates the hardware and instruction set of a different system. Guest code translated on the fly to run on the host's native architecture | Allows software designed for one type of hardware to run on entirely different hardware, high performance overhead due to constant translation. |
+
 
 
 ### Attacks
@@ -87,6 +89,12 @@ Indexed Table with overview of all the terminology that we have noted and common
 ### Vulnerability
 | Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
 | ---- | ---- | ---- | ---- | ---- |
+| Vm/Container Escape | When a malicious actor can utilise an attack to escape the container and gain access to the host machine | Through CVE vulnerabilities like a leaked file descriptor allowing you to point to host directories | Cause harm to Host machine, can be all of CIA | update virtual machines/containers |
+| Hypervisor vulnerabilities | Where one flaw in the shared layer affects every guest: example allowing a malicious guest to read and write arbitrary memory belonging to other VMs and privileged host control Dom0 | Exploiting weaknesses in paravirtualizations' grant copy mechanism which allows shared memory | Affect: full host compromise, C/I impacted can also be A. | Only by updating |
+| Resource Exhaustion | Where one guest consumes all resources that should be shared | A guest can cause a memory leak in the hypervisor, which could lead to a DoS of the entire host | Affects Host and potential DoS, Availability of CIA. |
+| Management Plane | The console already is the host | Attacker compromises the central management console which could lead to them owning the host | Affects C/I/A | software updates |
+
+
 
 ### Technology
 | Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
