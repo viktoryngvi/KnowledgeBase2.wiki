@@ -97,5 +97,5 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 * * ~~Content: Remove public info~~
 * * ~~Process: Add process~~
 * * ~~Online Resource Library: Add external sources to further studies~~
-* Viktor: Add Lecture 1, 2, 3
+* Viktor: ~~Add Lecture 1, 2, 3~~
 * * Glossary: Add to the glossary table
