@@ -129,6 +129,10 @@ Indexed Table with overview of all the terminology that we have noted and common
 | Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
 | ---- | ---- | ---- | ---- | ---- |
 | Hypervisor | Run multiple isolated VMs on one physical machine | Allocates virtual CPU, memory, storage and devices to each VM | VM escape, hypervisor vulnerabilities, shared-resource attacks, insecure snapshots | Mitigates: isolation between VMs<br>No mitigate: Malware inside VMs, all side-channel attacks or compromised hypervisors |
+| Provenance | Establishes image origin ad build history | Records information about the source, builder, and build process | Provenance may be falsified if not authenticated | Mitigates: Helps detect unexpected origins or build processes, No: Guarantees of secure code. |
+| Signatures | Verify image authenticity and integrity | Cryptographically signs an image digest | A compromised signing key can sign malicious images | Yes: Unauthorized modification after signing. No: Malicious content signed by a trusted party. |
+| Version Pinning | Ensure predictable image or dependency versions | References specific version or immutable digests | Pinned versions may become outdated | **Yes**: unexpected changes from mutable versions **No**: existing vulnerabilities in pinned components |
+| Vulnerability Scanning | identify known vulnerabilities | Compares image components against vulnerability databases | False negatives, uknown vulnerabilities, incomplete dependency visibility | **Yes**: Many known vulnerable packages. **No**: All zero-days or malicious code |
 
 
 ---
