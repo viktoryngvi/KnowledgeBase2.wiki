@@ -65,9 +65,19 @@ Indexed Table with overview of all the terminology that we have noted and common
 --- 
 
 ## Virtualization 
-| Term | Definition | Extra info | Link |
-| --- | --- | --- | --- |
-| Virtualization | Series of technologies that allow diving physical computing resources into a series of virtual machines, operating systems, processes or containers | Think of VMs like VirtualBox, UTM | |
+| Term | Definition | Extra info |
+| --- | --- | --- |
+| Virtualization | Technology that allows multiple virtual environments to to run on one physical machine | Uses a hypervisor to create an manage Virtual Machines (VMs) |
+| Virtual Machine (VM) | Software-based computer that runs its own operating system | Isolated from the host and other VMs, subject to hypervisor security. | Isolated from the host and other VMs, subject to hypervisor security. |
+| Host Machine | The physical machine that the hypervisor runs on | The "main" computer that runs virtual machines |
+| Guest Machine | Same as virtual machine, isolated computer system that runs on the host | Has it's own virtual CPU, RAM, disk, network and OS |
+| Orchestration | Automated management, provisioning, scaling and coordination of virtual machines and virtual infrastructure | Can do this across many hosts, example program for this: Kubernetes |
+| Bare-Metal Hypervisor (Type 1) | Runs directly on a computer's physical hardware without an underlying operating system | Hypervisor communicates directly with the physical CPU, memory and storage **Good performance**, provides better isolation, host crashing does not mean guests crash. |
+| Hosted Hypervisors (Type 2) | Installed just like any standard desktop program and relies on host operating system to manage hardware resources and device drivers | Easy to use, simple installation and configuration. **Performance overhead** every hardware request must pass through the host OS first, so performance is slower than Type 2. If the host crashes all guests also crash. |
+| Full Virtualization | Virtualization technique where a hypervisor completely simulates the underlying physical hardware, allowing an unmodified guest operating system to run inside a virtual machine as if it were installed directly on a physical computer. | The hypervisor intercepts privilege instructions from the gues OS, such as requests to access the CPU, memory or storage and translates them onto the physical hardware |
+| hardware-Assisted virtualization | Built in processor features (Intel VT-x and AMD-V) to let a hypervisor run virtual machines directly on the CPU without slow software based translation | **Good performance** Nearly all modern Type 1 and Type 2 hypervisors require hardware-assisted virtualization to be enabled in the computer's BIOS/UEFI to function. |
+| Paravirtualization | Where the guest OS core (kernel) is intentionally modified to recognize that it is running inside a virtual machine | The VM is aware it is virtualized and communicates directly with the hypervisor |
+| OS-Level virtualization (Containerization) | Shares the host OS kernel, but isolates appplications in "containers" | Has weaker security, all containers on a host talk to the same kernel, a kernel vulnerability exploited inside a container varries a higher risk of breaking out to the host compared to a hypervisor-isolated VM. |
 
 
 ### Attacks
@@ -80,6 +90,7 @@ Indexed Table with overview of all the terminology that we have noted and common
 
 ### Technology
 | Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 | Hypervisor | Run multiple isolated VMs on one physical machine | Allocates virtual CPU, memory, storage and devices to each VM | VM escape, hypervisor vulnerabilities, shared-resource attacks, insecure snapshots | Mitigates: isolation between VMs<br>No mitigate: Malware inside VMs, all side-channel attacks or compromised hypervisors |
 
 
