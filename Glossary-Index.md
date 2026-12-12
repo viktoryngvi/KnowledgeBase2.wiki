@@ -138,32 +138,98 @@ Indexed Table with overview of all the terminology that we have noted and common
 ---
 
 ## CLI
+
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
 ## OS
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
 ## Cryptography
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
 ## OSINT/OPSEC & Computer Networks
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
 ## Networks
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
@@ -174,38 +240,140 @@ Indexed Table with overview of all the terminology that we have noted and common
 | **Server-Side Request Forgery (SSRF)** | SSRF is a vulnerability that allows an attacker to induce a server-side application to make a request to arbitrary resources chosen by the attacker | | [L8 Web Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L8---Web-Security) |
 | Insecure Deserialisation | Insecure Deserialisation occurs when an application deserialises untrusted data without verifying its integrity or contents. | | [L8 Web Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L8---Web-Security) | 
 
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
+
 ---
 
 ## AI Security
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
 ## Binary Exploitation
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
 ## Defense
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
 ## Threat Modelling
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
 ## AI Agents
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
 
 ---
 
 ## Phishing
+### Concepts
 | Term | Definition | Extra info | Link |
 | --- | --- | --- | --- |
+
+### Attacks
+| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
+| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+
+### Vulnerability
+| Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
+| ---- | ---- | ---- | ---- | ---- |
+
+### Technology
+| Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
+| ---- | ---- | ---- | ---- | ---- |
