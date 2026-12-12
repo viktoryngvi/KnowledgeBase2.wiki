@@ -1,74 +1,73 @@
 
 ## Lecture 2:
 
-### Virtualization (Sýndarvæðing):
-Virtualization snýst um að nota hugbúnað til að skipta Vélinni upp í nokkrar sýndarvélar, operating systems, processes eða containers.
+### Virtualization:
+Virtualization is about using software to divide a machine into several virtual machines, operating systems, processes or containers.
 
-Maður ætti að virtualisa af nokkrum ástæðum:
-1. Isolation: takmarkar áhrif crashes og árása
-2. Sandboxing: prófa óþekktann hugbúnað í einangruðu umhverfi.
-3. Multi tenancy: ólýkir notendur geta notað vélina án þess að hafa aðgang að kerfum hvor annara.
-4. kostar minna og nýtir vélbúnaðinn betur
+There are several reasons to use virtualization:
+1. Isolation: Limits the impact of crashes and attacks.
+2. Sandboxing: Testing unknown software in an isolated environment.
+3. Multi tenancy: Different users can use the machine without having access to each other's systems.
+4. Costs less and makes better use of the hardware.
 
 ### Terminology:
-- Host machine: Vélin sem er að keyra Virtualisationið
-- Host OS: kerfið sett upp á Host machine
-- Guest Machine: Vélin sem er sett upp á host
-- Guest Host: Stýrikerfið sem er inni í vélinni
-- Hypervisor(VMM): Hugbúnaður sem býr til, keyrir og stjórnar VM
-- Orchestration: Sjálfvirk uppsetning, skölun og nettenging containera
+- Host machine: The machine that runs the virtualization.
+- Host OS: The operating system installed on the Host machine.
+- Guest Machine: The machine that is set up on the host.
+- Guest Host: The operating system inside the virtual machine.
+- Hypervisor(VMM): Software that creates, runs and manages VMs.
+- Orchestration: Automatic setup, scaling and networking of containers.
 
-Það eru til 2 tegundir af Hypervisor:
-1. Bare-metal Hypervisor: Keyrir beint á vélbúnaði
-2. Hosted Hypervisor: keyrir application á Host OS
+There are 2 types of Hypervisors:
+1. Bare-metal Hypervisor: Runs directly on the hardware.
+2. Hosted Hypervisor: Runs as an application on the Host OS.
 
 ### Virtualization methods:
-- Full Virtualization: Guest OS keyrir beint á sýndarvélbúnaði
-- Hardware assisted Virtualization: Nýtir Cpu-eiginleika til að hraða virtualization.
-- Paravirtualization: Guest OS notar sérstaka drivers eða Hypercalls til að vinna með hypervisor... það getur samt bætt við afköst og dregið r compatability
-- os-level virtualization: Containers deila sama kernel en hafa einangrað user space
-- Emulation: Hermir eftir Vélbúnaði og instruction set. Getur jafnvel hermt eftir öðru CPU arcitecture.
+- Full Virtualization: Guest OS runs directly on virtual hardware.
+- Hardware assisted Virtualization: Uses CPU features to speed up virtualization.
+- Paravirtualization: Guest OS uses special drivers or Hypercalls to communicate with the hypervisor... this can improve performance but reduce compatibility.
+- OS-level virtualization: Containers share the same kernel but have isolated user space.
+- Emulation: Emulates hardware and instruction sets. Can even emulate a different CPU architecture.
 
-| Eiginleikar| VM           | Containers |
+| Features | VM | Containers |
 |------------|--------------|------------|
-|Kernel      | Eigin kernel | Sameiginlegur kernel |
-|Stýrikerfi  | Eigin guest OS | Deilir kernel með host |
-|auðlindanotkun| Meiri      | Minni      |
-|Ræsing      |Hægari        | Hraðari    |
-|einangrun   |Yfirleitt sterkari | yfirleitt veikari |
+|Kernel | Own kernel | Shared kernel |
+|Operating system | Own guest OS | Shares kernel with host |
+|Resource usage | Higher | Lower |
+|Startup | Slower | Faster |
+|Isolation | Usually stronger | Usually weaker |
 
-### Virtualization security Challanges:
-- VM/Container Escape: ef eitt process kemst úr VM yfir í host
-- Hypervisor vulnerabilities: Veikleiki í sameiginlegu lagi getur haft áhrif á allar VM
-- Resourse exaustion: Einn í VM notar of mikið af sameiginlegum vélarkrafti
-- Management plane: árás á host VM´s
-- insecure immages: immage inniheldur veikleika
+### Virtualization security Challenges:
+- VM/Container Escape: When a process escapes from a VM to the host.
+- Hypervisor vulnerabilities: A vulnerability in a shared layer can affect all VMs.
+- Resource exhaustion: One VM uses too many shared computing resources.
+- Management plane: An attack on the VM host.
+- Insecure images: An image contains vulnerabilities.
 
 ### Side channel Attacks:
-Aflar upplýsingum óbeint með því að mæla hegðun sameiginlegs vélbúnaðar t.d cache timing.
-sameigilegur vélbúnaður er CPU cache, branch predators, vector units og memmory controllers.
+Obtains information indirectly by measuring the behaviour of shared hardware, e.g. cache timing.
+Shared hardware includes CPU cache, branch predictors, vector units and memory controllers.
 
 ### Security by method:
-- mest öryggi: Physical machine
-- minna öryggi: Type 1 Hypervisor
-- enn minna öryggi: Type 2 Hypervisor
-- minnsta öryggi: Containers
-- emulation er þanna einhverstaðar. getur verið byggt upp á öryggi en er það oftast ekki
+- Highest security: Physical machine
+- Lower security: Type 1 Hypervisor
+- Even lower security: Type 2 Hypervisor
+- Lowest security: Containers
+- Emulation is somewhere in between. It can be designed around security but usually is not.
 
-### Migating security risks:
-- Patch managemet: Halda Supervisors guest og containers uppfærðum
-- Least privilege: Takamarka aðganginn.
-- Secure configuration: Slökkva á ónotuðum ports og eiginleikum
-- Network Segmentation: Einangra management, guest og host
-- Secure images: Nota áreiðanleg images og kanna eftir veikleikum
-- Monitoring og logging: Greina grugguga hegðun
+### Mitigating security risks:
+- Patch management: Keep Hypervisors, guests and containers updated.
+- Least privilege: Limit access.
+- Secure configuration: Disable unused ports and features.
+- Network Segmentation: Isolate management, guest and host.
+- Secure images: Use trusted images and check for vulnerabilities.
+- Monitoring and logging: Detect suspicious behaviour.
 
- ### What is a container:
-- Filesystem: Hvaða Skrár container, image og writeable layer
-- Network: Network interfaces, IP og ports
-- Users: User og Group ID
-- Control Groups: takmarka auðlindanotkun
+### What is a container:
+- Filesystem: The container's files, image and writable layer.
+- Network: Network interfaces, IP and ports.
+- Users: User and Group ID.
+- Control Groups: Limit resource usage.
 
-### SSH og Key pairs:
-- SSH veitir dulkóðaða fjartengingu og shell Public key (.pub) má deila, private key geymist hjá þér og á aldrei að
-afhenda öðrum. Server sannreynir að þú sért með réttan private key með public key.
+### SSH and Key pairs:
+- SSH provides an encrypted remote connection and shell. The public key (.pub) can be shared, while the private key stays with you and should never be given to others. The server verifies that you have the correct private key using the public key.
