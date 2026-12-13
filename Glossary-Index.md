@@ -368,14 +368,57 @@ VIndexed Table with overview of all the terminology that we have noted and commo
 | Authenticated encryption (AEAD) | Modern cryptographic mode that combines confidentiality (scrambling data) and integrity/authenticity (detecting tampering) int a single, indivisible operation | Takes four inputs: a secret key, unique nonce (Number only used once), the plaintext and option Associated Data, and outputs two things: ciphertext and authentication tag. |
 | Key exchange / Key agreement | When two parties establish a shared secret key over an insecure public network, like the internet without transmitting the secret key itself | Color example from the lectures. |
 | Hybrid encryption | A design pattern that combines the convenience of public-key (asymmetric) cryptography with the high speed of symmetric encryption | Nearly every modern secure communications systems from HTTPS to encrypted email and cloud storage |
+| Non-repudiation | When a sender cannot credibly deny having sent a message | Example: Symmetric keys aren't enough -> if alice and bob share a secret key to create a message authentication code (MAC), either person could have generated that tag |
+| Replay protection | Ensures that an attacker cannot intercept a valid, authenticated message and resend it later to trick a system into repeating an action | |
+| One-way functions | mathematical operation that is fast and easy to compute in one direction but impossible to reverse in the opposite direction | |
+| Deterministic functions | A function that always produces the exact same output whenever you give it the same input | |
+| Pseudorandom number generation (PRNG) | Deterministic algorithm that takes a short, initial secret value (seed) and stretches it into a long sequence of numbers that _appear_ random | Because computers are deterministic machines, they cannot create true randomness out of thing air and rely on PRNG. |
+| Cryptographically secure random number generation (CSPRNG) | Unlike PRNG, CSPRNG has unpredictability against an active attacker | Built from cryptographic primitives (like AES, SHA-256, or ChaCha20, so future outputs cannot be deduced. |
+| Nonce | Number only used once, a unique value, either a random number or an incrementing counter that is never repeated under the same cryptographic key | primary job: inject freshness and uniqueness into an operation so that encrypting or authenticating the same message twice produces completely different results. |
+| Salt | Unique per user (freshly generated for every account), used to add to a hash to generate a unique hash | Like password123 with unique salts produces different hashes, good for database storage |
+| Pepper | Salt usually sits next to the password in a database, but pepper lives outside the database, similar to salt, it's a unique string that adds to a hash but is global on all values | Salt and Pepper are generally used together => Stored Hash = Hash(Password + Unique Salt + Secret Pepper) |
+| Certificate Authorities | A trusted organization that acts like a digital passport agency for the internet | Verifies the identity of websites, companies and devices and issues digital certificates |
+| Chain of trust | Hierarchical sequence of digital certificates that allows your device to verify an unfamiliar website's identity by tracing its cryptographic signature step-by-step back to a trusted authority already build on your system | Instead of having one massive, exposed master key sign every certificate on the internet, trust flows downward through linked layers - like a verified chain of custody, you have to have someone you trust in the end. |
+
+ 
 
 ### Attacks
-| Attack | Surface | Layer | Function | Principle | Breaks | Methodology |
-| ----   | ----    | ----  | ----     | ----      | ----   | ---- |
+| Attack | Brief description |
+| ----   | ---- |
+| Preimage attack | Finding an input that matches a given hash |
+| Second-Preimage attack | Finding another input matching a specific existing input's hash |
+| Collision attack | Finding two different inputs producing the same hash |
+| Password cracking | Recovering password by testing guesses against hashes |
+| Offline password attack | Cracking stolen password hashes without interacting with the server |
+| Dictionary attack | Testing passwords from wordlists |
+| Rainbow table attack | Using precomputed hash tables to recover passwords |
+| Bute-force attack | Exhaustively testing possible passwords or keys |
+| Replay attack | capturing and reusing valid authentication messages |
+| Man-in-the-Middle (MitM) | Intercepting communication between two parties |
+| Ciphertext manipulation | Modifying encrypted data when integrity protection is absent |
+| Certificate forgery | Creating fraudulent certificates to impersonate trusted entities |
+| Digital signature forgery | Producing signatures that appear legitimate |
+| Private key recovery | Recovering cryptographic keys from weaknesses int heir generation or uses |
+
+### Real world attack examples
+| Example | Associated Attack |
+| ---- | ---- |
+| Flame Malware (2012) | MD5 collision attack used in certificate forgery |
+| SHAttered (2017) | Practical SHA-1 collision attack |
+| PlayStation 3 (2010) | Private key recovery through repeated signature nonces |
+| eMudhra (2026) | Recovery of weak certificate-authority private keys |
+
 
 ### Vulnerability
 | Vulnerability | What is it | How is it exploited | Affect/CIA Impact | Fix |
 | ---- | ---- | ---- | ---- | ---- |
+| Weak cryptographic Keys | Using keys that are too short or derived from weak passwords | Attackers use brute-force craking or modern factoring alrogithms on cloud GPUs to recover keys | Attackers decrypt sensitive traffic or forge signatures | Enforce modern minimum key lengths and use slow KDFs (Argon2id) for password derived keys |
+| Predictable Private Keys | Asymmetric private keys generate from deterministic values, hardcoded seeds or shared prime factors across devices | Attackers reconstruct the private key directly or run Greatest Common Divisor (GCD) batch scans across public certificates to find shared primes | Complete Impersination of server / users and full decryption of past / future traffic | Generate private keys exclusively using hardware-backed entropy and an OS level CPRNG, never hardcode keys or reuse key pairs across devices |
+| Insufficient Entropy | Generating keys or tokens before the system has gathered enough unpredicatable physical randomness | Because the pool of possible starting states is tiny, attackers can guess all possible states generated during early boot to find the key | Confidentiality and Integrity: compromises of sessions keys, TLS certificates, or disk encryption keys | Block cryptographic operations until the OS entropy pool is initialized and enable hardware RNG instructions RDRANG |
+| Insecure Random Number Generation | Using Non cryptographic randomness APIs (Math.Random()) for security sensitive values | Attackers observe a handful of generated outputs (like password-reset tokens) deduce the internal state and predict future tokens | Confidentiality and integrity, account takeoers, session hijacking, and forged nonces | Replace standard random utilities with Cryptographically Secure PRNGs |
+| Weak PRNG implementations | Flaws in the underlying random generator algorithm itself or its seeding logic | Attackers precompute the tiny space of possible outputs or use mathematical backdoors to recover internal state | Confidentiality and integrity, widespread compromise of SSH keys, TLS certificates and VPN sessions across affected systems | Rely exclusively on vetted standard OS/Kernel CSPRNGs and keep crypto libraries patched |
+| Cryptographic hash collisions | Two distinct inputs producing the exact same hash digest output due to mathematical weaknesses or too short output lengths | An attacker crafts a benign file and a malicious file with identical hashes, gets the benign one digitally signed and swaps in the malicious file. | Integrity, bypassing digital signatures, code-signing checks and file-integrity verification | Use collision-resistant hash functions with at least 256-bit output |
+
 
 ### Technology
 | Technology | What is it for | How it works | Security issues | Mitigate or Not Mitigate |
