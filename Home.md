@@ -45,7 +45,7 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | [[Lecture 2: Virtualization]] | [L2 ‐ Virtualization](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L2-%E2%80%90-Virtualization)| [Quiz 2 ‐ Virtualization](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-2-%E2%80%90-Virtualization) |
 | [[Lecture 3: Command Line Interface]] | [L3 ‐ CLI](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L3-%E2%80%90-CLI)| [Quiz 3 ‐ Command Line](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-3-%E2%80%90-Command-Line) |
 | [[Lecture 4: Operating Systems]] | [L4 ‐ OS](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L4-%E2%80%90-OS) | [Quiz 4 ‐ OS Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-4-%E2%80%90-OS-Security) |
-| [[Lecture 5: Cryptography]] | [Lab 5 - Privilege Escalation](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Lab-5---Privilege-Escalation) | [Quiz 5 ‐ Cryptography](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-5-%E2%80%90-Cryptography) |
+| [[Lecture 5: Cryptography]] | [L5 ‐ Cryptography](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L5-%E2%80%90-Cryptography) | [Quiz 5 ‐ Cryptography](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-5-%E2%80%90-Cryptography) |
 | [[Lecture 6: Open Source Intelligence]] | [L6 ‐ OSINT OPSEC & Computer Networks](https://github.com/viktoryngvi/KnowledgeBase2/wiki/L6-%E2%80%90-OSINT-OPSEC-%26-Computer-Networks) | [[Quiz 6 - OSINT OPSEC & Computer Networks]] |
 | [[Lecture 7 ‐ Computer Networks]] | [[L7 - Computer Networking]] | [[Quiz 7 ‐ Network Security]] | 
 | [[Lecture 8 ‐ Web Security]] | [[L8 - Web Security]] | [Quiz 8: Web Security](https://github.com/viktoryngvi/KnowledgeBase2/wiki/Quiz-8:-Web-Security) |
