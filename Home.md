@@ -90,21 +90,7 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | ---- |
 | [[Tools and Commands]] |
 
-| **Linux** | **Windows** | **MacOs** |
-| ---- | ---- | ---- |
-| [Linux](Linux-Console-Commands) | [Windows](Windows-Console-Commands) | MacOs |
-
 ---
 
 [Self-reflections](Self-reflections)
 
----
-
-## TODO
-*~~Óli: Add further studies~~
-* ~~Bjarki: Finish the remaining further studies~~
-* * ~~Content: Remove public info~~
-* * ~~Process: Add process~~
-* * ~~Online Resource Library: Add external sources to further studies~~
-* Viktor: ~~Add Lecture 1, 2, 3~~
-* * Glossary: Add to the glossary table
