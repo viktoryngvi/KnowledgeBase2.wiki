@@ -92,5 +92,6 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 
 ---
 ##Self-reflections
+
 [Self-reflections](Self-reflections)
 
