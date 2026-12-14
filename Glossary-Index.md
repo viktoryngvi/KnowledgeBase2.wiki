@@ -1,4 +1,4 @@
-VIndexed Table with overview of all the terminology that we have noted and common attacks and their explanations, Vulnerabilities and technologies split by chapters.
+VIndexed Table with overview of all the terminology that we have noted and common attacks and their explanations, Vulnerabilities and technologies split by chapters where it may apply and felt necessary / useful to add, especially for the exam.
 
 ## Table of Contents
 | Chapter |
