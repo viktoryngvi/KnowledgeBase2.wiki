@@ -1,0 +1,7 @@
+Ólafur Hafstein, olafurh24@ru.is
+
+####Structure:#### Bjarki, without a doubt, deserves all the credit for how the wiki is now structured. He re-organized pretty much everything, structured it all better and did it in unique ways like using a table for the commands and such, to which I copied when I added the rest. 
+
+####What worked:#### First time I ever used github for a wiki and while it was a rough start, I feel I learned a lot in using it and can see it being quite useful as a personal wiki, storing lecture notes, commands, codes and so on. I communicated regularly with Bjarka and I'd say were on the same page throughout the process. 
+
+What was hard: This group, Knowledge-Base 2, has 10 people in it, but well over 90% of the work was done by Bjarki and I. We had to do a lot of stuff with just the two of us, which made things quite difficult in also managing this course and doing the Further Studies sections and whatever extra reading materials the teacher had linked us. It became frustrating enough that we talked to it about the teacher, who, thankfully, said that will be taken into account when they grade for the wiki. I have no idea where the rest of the team is, I think at least 2 had dropped out and 1 expressed no interest in working on the wiki as it only gives us 10% of the grade. 
