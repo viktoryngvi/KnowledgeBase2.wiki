@@ -94,7 +94,7 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | ---- | ---- | ---- |
 | [Linux](Linux-Console-Commands) | [Windows](Windows-Console-Commands) | MacOs |
 
-[Self-Reflections]
+[Self-Reflections](Self-Reflections)
 
 ---
 
