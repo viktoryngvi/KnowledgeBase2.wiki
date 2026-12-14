@@ -91,6 +91,6 @@ In the sidebar material can also be accessed as indexed for quick viewing, while
 | [[Tools and Commands]] |
 
 ---
-
+##Self-reflections
 [Self-reflections](Self-reflections)
 
