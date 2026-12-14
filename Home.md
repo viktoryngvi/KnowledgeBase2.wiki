@@ -8,6 +8,7 @@
 | 3. [Terminology](#Terminology)|
 | 4. [Online Resources](#Online-Resources) |
 | 5. [Tools & Commands](#Tools-&-Commands) |
+| 6. [Self‐reflections](#Self‐reflections) |
 
 
 ## Introduction
